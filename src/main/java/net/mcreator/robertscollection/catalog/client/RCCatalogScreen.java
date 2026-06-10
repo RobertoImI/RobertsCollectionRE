@@ -104,9 +104,7 @@ public class RCCatalogScreen extends Screen {
         List<Component> lines = new ArrayList<>();
         lines.add(Component.translatable(figure.translationKey()).withStyle(style -> style.withBold(true)));
         lines.add(Component.translatable(owned ? "catalog.roberts_collection.status.owned" : "catalog.roberts_collection.status.missing"));
-        lines.add(Component.translatable("catalog.roberts_collection.tooltip.rarity", Component.translatable(figure.rarity().translationKey())).withStyle(style -> style.withColor(figure.rarity().color())));
         lines.add(Component.translatable("catalog.roberts_collection.tooltip.category", Component.translatable(figure.category().translationKey())));
-        lines.add(Component.translatable("catalog.roberts_collection.tooltip.special", Component.translatable(figure.special() ? "catalog.roberts_collection.yes" : "catalog.roberts_collection.no")));
         graphics.renderComponentTooltip(font, lines, mouseX, mouseY);
     }
 
@@ -141,6 +139,7 @@ public class RCCatalogScreen extends Screen {
             case ALL, BOX_SET_1 -> "collection_box_1";
             case BOX_SET_2 -> "collection_box_2";
             case BOX_SET_3 -> "collection_box_3";
+            case BOX_SET_4 -> "collection_box_4";
             case SPECIALS -> "special_steve";
         };
     }
