@@ -201,6 +201,8 @@
   "catalog.roberts_collection.status.missing": "Status: Missing",
   "catalog.roberts_collection.tooltip.rarity": "Rarity: %s",
   "catalog.roberts_collection.tooltip.category": "Box or category: %s",
+  "catalog.roberts_collection.tooltip.click_mark": "Click to mark as owned",
+  "catalog.roberts_collection.tooltip.click_unmark": "Click to mark as missing",
   "catalog.roberts_collection.tooltip.special": "Special: %s",
   "catalog.roberts_collection.yes": "Yes",
   "catalog.roberts_collection.no": "No",

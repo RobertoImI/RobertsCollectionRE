@@ -201,6 +201,8 @@
   "catalog.roberts_collection.status.missing": "Estado: Faltante",
   "catalog.roberts_collection.tooltip.rarity": "Rareza: %s",
   "catalog.roberts_collection.tooltip.category": "Caja o categoría: %s",
+  "catalog.roberts_collection.tooltip.click_mark": "Haz clic para marcarla como obtenida",
+  "catalog.roberts_collection.tooltip.click_unmark": "Haz clic para marcarla como faltante",
   "catalog.roberts_collection.tooltip.special": "Especial: %s",
   "catalog.roberts_collection.yes": "Sí",
   "catalog.roberts_collection.no": "No",

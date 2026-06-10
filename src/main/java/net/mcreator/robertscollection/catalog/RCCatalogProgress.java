@@ -44,6 +44,13 @@ public final class RCCatalogProgress {
         return changed;
     }
 
+    public static synchronized boolean toggleOwned(MinecraftServer server, UUID playerId, String figureId) {
+        if (!RCCatalogRegistry.contains(figureId)) return false;
+        return isOwned(server, playerId, figureId)
+                ? revokeOwned(server, playerId, figureId)
+                : markOwned(server, playerId, figureId);
+    }
+
     public static synchronized Set<String> getOwned(MinecraftServer server, UUID playerId) {
         return Set.copyOf(data(server).getOrDefault(playerId, Set.of()));
     }

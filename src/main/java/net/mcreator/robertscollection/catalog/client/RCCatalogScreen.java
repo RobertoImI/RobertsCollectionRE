@@ -7,9 +7,11 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemStack;
+import net.mcreator.robertscollection.RobertsCollectionMod;
 import net.mcreator.robertscollection.catalog.RCCatalogCategory;
 import net.mcreator.robertscollection.catalog.RCCatalogFigure;
 import net.mcreator.robertscollection.catalog.RCCatalogRegistry;
+import net.mcreator.robertscollection.catalog.network.RCCatalogToggleMessage;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -105,6 +107,7 @@ public class RCCatalogScreen extends Screen {
         lines.add(Component.translatable(figure.translationKey()).withStyle(style -> style.withBold(true)));
         lines.add(Component.translatable(owned ? "catalog.roberts_collection.status.owned" : "catalog.roberts_collection.status.missing"));
         lines.add(Component.translatable("catalog.roberts_collection.tooltip.category", Component.translatable(figure.category().translationKey())));
+        lines.add(Component.translatable(owned ? "catalog.roberts_collection.tooltip.click_unmark" : "catalog.roberts_collection.tooltip.click_mark"));
         graphics.renderComponentTooltip(font, lines, mouseX, mouseY);
     }
 
@@ -116,6 +119,11 @@ public class RCCatalogScreen extends Screen {
                 if (inside(mouseX, mouseY, panelX + 7, y, SIDEBAR_WIDTH - 14, 42)) { category = value; scroll = 0; return true; }
                 y += 44;
             }
+            RCCatalogFigure clickedFigure = figureAt(mouseX, mouseY);
+            if (clickedFigure != null) {
+                RobertsCollectionMod.PACKET_HANDLER.sendToServer(new RCCatalogToggleMessage(clickedFigure.id()));
+                return true;
+            }
         }
         return super.mouseClicked(mouseX, mouseY, button);
     }
@@ -124,6 +132,17 @@ public class RCCatalogScreen extends Screen {
     public boolean mouseScrolled(double mouseX, double mouseY, double delta) {
         if (inside(mouseX, mouseY, gridX, gridY, gridWidth, gridHeight)) { scroll -= (int) (delta * 24); clampScroll(); return true; }
         return super.mouseScrolled(mouseX, mouseY, delta);
+    }
+
+    private RCCatalogFigure figureAt(double mouseX, double mouseY) {
+        if (!inside(mouseX, mouseY, gridX, gridY, gridWidth, gridHeight)) return null;
+        List<RCCatalogFigure> figures = RCCatalogRegistry.inCategory(category);
+        for (int index = 0; index < figures.size(); index++) {
+            int x = gridX + (index % columns) * cellSize;
+            int y = gridY + (index / columns) * cellSize - scroll;
+            if (inside(mouseX, mouseY, x + 2, y + 2, cellSize - 6, cellSize - 6)) return figures.get(index);
+        }
+        return null;
     }
 
     private void clampScroll() {
