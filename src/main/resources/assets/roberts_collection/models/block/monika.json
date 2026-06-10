@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/monika",
+  "textures": {
+    "all": "roberts_collection:block/monikaicon",
+    "particle": "roberts_collection:block/monikaicon",
+    "0": "roberts_collection:block/monika",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

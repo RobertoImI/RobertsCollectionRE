@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/saitama",
+  "textures": {
+    "all": "roberts_collection:block/saitamaicon",
+    "particle": "roberts_collection:block/saitamaicon",
+    "0": "roberts_collection:block/saitama",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

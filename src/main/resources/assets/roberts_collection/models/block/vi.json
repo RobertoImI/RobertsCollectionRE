@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/vi",
+  "textures": {
+    "all": "roberts_collection:block/viicon",
+    "particle": "roberts_collection:block/viicon",
+    "0": "roberts_collection:block/vi",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

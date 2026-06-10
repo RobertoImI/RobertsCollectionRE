@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/natsuki",
+  "textures": {
+    "all": "roberts_collection:block/natsukiicon",
+    "particle": "roberts_collection:block/natsukiicon",
+    "0": "roberts_collection:block/natsuki",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

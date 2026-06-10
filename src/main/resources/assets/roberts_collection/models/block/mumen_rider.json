@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/mumenrider",
+  "textures": {
+    "all": "roberts_collection:block/mumenridericon",
+    "particle": "roberts_collection:block/mumenridericon",
+    "0": "roberts_collection:block/mumenrider",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

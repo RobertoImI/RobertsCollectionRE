@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "laracroft",
+        "1": "figurebase"
+      },
+      "name": "default"
+    }
+  }
+}

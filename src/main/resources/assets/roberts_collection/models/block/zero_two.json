@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/zerotwo",
+  "textures": {
+    "all": "roberts_collection:block/zerotwoicon",
+    "particle": "roberts_collection:block/zerotwoicon",
+    "0": "roberts_collection:block/zerotwo",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

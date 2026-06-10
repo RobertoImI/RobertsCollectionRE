@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/mirakpopdemonhunters",
+  "textures": {
+    "all": "roberts_collection:block/mirakpopdemonhuntersicon",
+    "particle": "roberts_collection:block/mirakpopdemonhuntersicon",
+    "0": "roberts_collection:block/mirakpopdemonhunters",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

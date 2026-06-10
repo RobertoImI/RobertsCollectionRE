@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/isaacclarke",
+  "textures": {
+    "all": "roberts_collection:block/isaacclarkeicon",
+    "particle": "roberts_collection:block/isaacclarkeicon",
+    "0": "roberts_collection:block/isaacclarke",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

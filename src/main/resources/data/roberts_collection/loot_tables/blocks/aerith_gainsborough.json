@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "roberts_collection:blocks/aerith_gainsborough",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "roberts_collection:aerith_gainsborough"
+        }
+      ]
+    }
+  ]
+}

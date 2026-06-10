@@ -1,0 +1,11 @@
+{
+  "parent": "roberts_collection:custom/theoceleste",
+  "textures": {
+    "all": "roberts_collection:block/theocelesteicon",
+    "particle": "roberts_collection:block/theocelesteicon",
+    "0": "roberts_collection:block/theoceleste",
+    "1": "roberts_collection:block/figurebase",
+    "2": "roberts_collection:block/theobeard"
+  },
+  "render_type": "cutout"
+}

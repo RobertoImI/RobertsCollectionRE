@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "roberts_collection:block/john_wick"
+    },
+    "facing=east": {
+      "model": "roberts_collection:block/john_wick",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "roberts_collection:block/john_wick",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "roberts_collection:block/john_wick",
+      "y": 270
+    }
+  }
+}

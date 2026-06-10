@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/vaultboy",
+  "textures": {
+    "all": "roberts_collection:block/vaultboyicon",
+    "particle": "roberts_collection:block/vaultboyicon",
+    "0": "roberts_collection:block/vaultboy",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

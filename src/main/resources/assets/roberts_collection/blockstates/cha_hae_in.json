@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "roberts_collection:block/cha_hae_in"
+    },
+    "facing=east": {
+      "model": "roberts_collection:block/cha_hae_in",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "roberts_collection:block/cha_hae_in",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "roberts_collection:block/cha_hae_in",
+      "y": 270
+    }
+  }
+}

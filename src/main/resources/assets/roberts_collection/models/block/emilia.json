@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/emiliarezero",
+  "textures": {
+    "all": "roberts_collection:block/emiliaicon",
+    "particle": "roberts_collection:block/emiliaicon",
+    "0": "roberts_collection:block/emiliarezero",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

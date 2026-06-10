@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "roberts_collection:block/ram"
+    },
+    "facing=east": {
+      "model": "roberts_collection:block/ram",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "roberts_collection:block/ram",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "roberts_collection:block/ram",
+      "y": 270
+    }
+  }
+}

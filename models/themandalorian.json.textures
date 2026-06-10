@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "themandalorian",
+        "1": "figurebase"
+      },
+      "name": "default"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/ryu",
+  "textures": {
+    "all": "roberts_collection:block/ryuicon",
+    "particle": "roberts_collection:block/ryuicon",
+    "0": "roberts_collection:block/ryu",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

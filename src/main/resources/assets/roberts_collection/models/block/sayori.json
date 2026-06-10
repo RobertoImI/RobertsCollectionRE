@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/sayori",
+  "textures": {
+    "all": "roberts_collection:block/sayoriicon",
+    "particle": "roberts_collection:block/sayoriicon",
+    "0": "roberts_collection:block/sayori",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

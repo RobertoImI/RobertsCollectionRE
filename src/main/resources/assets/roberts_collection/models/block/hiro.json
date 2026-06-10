@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/hiro",
+  "textures": {
+    "all": "roberts_collection:block/hiroicon",
+    "particle": "roberts_collection:block/hiroicon",
+    "0": "roberts_collection:block/hiro",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

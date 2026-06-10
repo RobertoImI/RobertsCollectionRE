@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/tatsumaki",
+  "textures": {
+    "all": "roberts_collection:block/tatsumakiicon",
+    "particle": "roberts_collection:block/tatsumakiicon",
+    "0": "roberts_collection:block/tatsumaki",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

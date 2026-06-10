@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "mabelpines",
+        "1": "figurebase"
+      },
+      "name": "default"
+    }
+  }
+}

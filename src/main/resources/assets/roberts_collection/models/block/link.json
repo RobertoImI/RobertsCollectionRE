@@ -1,0 +1,11 @@
+{
+  "parent": "roberts_collection:custom/link",
+  "textures": {
+    "all": "roberts_collection:block/linkicon",
+    "particle": "roberts_collection:block/linkicon",
+    "0": "roberts_collection:block/link",
+    "1": "roberts_collection:block/figurebase",
+    "3": "roberts_collection:block/mastersword"
+  },
+  "render_type": "cutout"
+}

@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "sungjinwoo",
+        "1": "figurebase"
+      },
+      "name": "default"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/jinxarcane",
+  "textures": {
+    "all": "roberts_collection:block/jinxarcaneicon",
+    "particle": "roberts_collection:block/jinxarcaneicon",
+    "0": "roberts_collection:block/jinxarcane",
+    "1": "roberts_collection:block/specialtexture"
+  },
+  "render_type": "cutout"
+}

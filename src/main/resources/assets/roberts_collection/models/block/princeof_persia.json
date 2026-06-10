@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/princeofpersia",
+  "textures": {
+    "all": "roberts_collection:block/princeofpersiaicon",
+    "particle": "roberts_collection:block/princeofpersiaicon",
+    "0": "roberts_collection:block/princeofpersia",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

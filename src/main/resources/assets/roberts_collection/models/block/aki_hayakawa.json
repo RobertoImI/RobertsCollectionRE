@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/akichm",
+  "textures": {
+    "all": "roberts_collection:block/akichmicon",
+    "particle": "roberts_collection:block/akichmicon",
+    "0": "roberts_collection:block/akichm",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

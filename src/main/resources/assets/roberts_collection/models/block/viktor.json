@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/viktorarcane",
+  "textures": {
+    "all": "roberts_collection:block/viktorarcaneicon",
+    "particle": "roberts_collection:block/viktorarcaneicon",
+    "0": "roberts_collection:block/viktorarcane",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

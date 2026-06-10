@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/remrezero",
+  "textures": {
+    "all": "roberts_collection:block/remicon",
+    "particle": "roberts_collection:block/remicon",
+    "0": "roberts_collection:block/remrezero",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "specialsteve",
+        "1": "specialtexture"
+      },
+      "name": "default"
+    }
+  }
+}

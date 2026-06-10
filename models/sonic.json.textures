@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "sonic",
+        "1": "figurebase"
+      },
+      "name": "default"
+    }
+  }
+}

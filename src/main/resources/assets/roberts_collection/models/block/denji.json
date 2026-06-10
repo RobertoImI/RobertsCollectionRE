@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/denjichm",
+  "textures": {
+    "all": "roberts_collection:block/denjichmicon",
+    "particle": "roberts_collection:block/denjichmicon",
+    "0": "roberts_collection:block/denjichm",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

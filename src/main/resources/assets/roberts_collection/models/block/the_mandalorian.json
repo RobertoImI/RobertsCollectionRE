@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/themandalorian",
+  "textures": {
+    "all": "roberts_collection:block/themandalorianicon",
+    "particle": "roberts_collection:block/themandalorianicon",
+    "0": "roberts_collection:block/themandalorian",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "mumenrider",
+        "1": "figurebase"
+      },
+      "name": "default"
+    }
+  }
+}

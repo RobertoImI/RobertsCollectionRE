@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/sungjinwoo",
+  "textures": {
+    "all": "roberts_collection:block/sungjinwooicon",
+    "particle": "roberts_collection:block/sungjinwooicon",
+    "0": "roberts_collection:block/sungjinwoo",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

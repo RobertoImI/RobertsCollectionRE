@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/sanprincessmononoke",
+  "textures": {
+    "all": "roberts_collection:block/sanprincessmononokeicon",
+    "particle": "roberts_collection:block/sanprincessmononokeicon",
+    "0": "roberts_collection:block/sanprincessmononoke",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

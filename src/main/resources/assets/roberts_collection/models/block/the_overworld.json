@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/15thanniversaryoverworld",
+  "textures": {
+    "all": "roberts_collection:block/15thanniversaryoverworldicon",
+    "particle": "roberts_collection:block/15thanniversaryoverworldicon",
+    "0": "roberts_collection:block/15thanniversaryoverworld",
+    "1": "roberts_collection:block/specialtexture"
+  },
+  "render_type": "cutout"
+}

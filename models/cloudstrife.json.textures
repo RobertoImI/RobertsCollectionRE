@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "cloudstrife",
+        "1": "figurebase"
+      },
+      "name": "default"
+    }
+  }
+}

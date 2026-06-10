@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/dipperpines",
+  "textures": {
+    "all": "roberts_collection:block/dipperpinesicon",
+    "particle": "roberts_collection:block/dipperpinesicon",
+    "0": "roberts_collection:block/dipperpines",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

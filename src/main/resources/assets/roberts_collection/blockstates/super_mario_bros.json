@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "roberts_collection:block/super_mario_bros"
+    },
+    "facing=east": {
+      "model": "roberts_collection:block/super_mario_bros",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "roberts_collection:block/super_mario_bros",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "roberts_collection:block/super_mario_bros",
+      "y": 270
+    }
+  }
+}

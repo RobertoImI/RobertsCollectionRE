@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/himenochm",
+  "textures": {
+    "all": "roberts_collection:block/himenochmicon",
+    "particle": "roberts_collection:block/himenochmicon",
+    "0": "roberts_collection:block/himenochm",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

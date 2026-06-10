@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/pacman",
+  "textures": {
+    "all": "roberts_collection:block/pacmanicon",
+    "particle": "roberts_collection:block/pacmanicon",
+    "1": "roberts_collection:block/figurebase",
+    "2": "roberts_collection:block/pacman"
+  },
+  "render_type": "cutout"
+}

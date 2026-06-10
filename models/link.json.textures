@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "link",
+        "1": "figurebase",
+        "3": "mastersword"
+      },
+      "name": "default"
+    }
+  }
+}

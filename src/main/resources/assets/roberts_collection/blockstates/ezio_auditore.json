@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "roberts_collection:block/ezio_auditore"
+    },
+    "facing=east": {
+      "model": "roberts_collection:block/ezio_auditore",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "roberts_collection:block/ezio_auditore",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "roberts_collection:block/ezio_auditore",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "roberts_collection:block/doom_slayer"
+    },
+    "facing=east": {
+      "model": "roberts_collection:block/doom_slayer",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "roberts_collection:block/doom_slayer",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "roberts_collection:block/doom_slayer",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/chunli",
+  "textures": {
+    "all": "roberts_collection:block/chunliicon",
+    "particle": "roberts_collection:block/chunliicon",
+    "0": "roberts_collection:block/chunli",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

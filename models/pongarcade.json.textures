@@ -1,0 +1,14 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "1": "figurebase",
+        "2": "pong",
+        "3": "pongscreen",
+        "4": "ponglogo",
+        "missing": ""
+      },
+      "name": "default"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/sonic",
+  "textures": {
+    "all": "roberts_collection:block/sonicicon",
+    "particle": "roberts_collection:block/sonicicon",
+    "0": "roberts_collection:block/sonic",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/captainjacksparrow",
+  "textures": {
+    "all": "roberts_collection:block/captainjacksparrowicon",
+    "particle": "roberts_collection:block/captainjacksparrowicon",
+    "0": "roberts_collection:block/captainjacksparrow",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "roberts_collection:block/guy_manuel"
+    },
+    "facing=east": {
+      "model": "roberts_collection:block/guy_manuel",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "roberts_collection:block/guy_manuel",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "roberts_collection:block/guy_manuel",
+      "y": 270
+    }
+  }
+}

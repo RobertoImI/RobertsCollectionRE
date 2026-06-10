@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "remrezero",
+        "1": "figurebase"
+      },
+      "name": "default"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/mysterio",
+  "textures": {
+    "all": "roberts_collection:block/mysterioicon",
+    "particle": "roberts_collection:block/mysterioicon",
+    "0": "roberts_collection:block/mysterio",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

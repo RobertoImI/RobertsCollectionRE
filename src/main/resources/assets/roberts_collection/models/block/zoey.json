@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/zoeykpopdemonhunters",
+  "textures": {
+    "all": "roberts_collection:block/zoeykpopdemonhuntersicon",
+    "particle": "roberts_collection:block/zoeykpopdemonhuntersicon",
+    "0": "roberts_collection:block/zoeykpopdemonhunters",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

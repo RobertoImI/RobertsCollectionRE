@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/ekkoarcane",
+  "textures": {
+    "all": "roberts_collection:block/ekkoarcaneicon",
+    "particle": "roberts_collection:block/ekkoarcaneicon",
+    "0": "roberts_collection:block/ekkoarcane",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

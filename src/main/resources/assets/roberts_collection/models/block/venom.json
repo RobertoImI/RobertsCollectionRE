@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/venom",
+  "textures": {
+    "all": "roberts_collection:block/venomicon",
+    "particle": "roberts_collection:block/venomicon",
+    "0": "roberts_collection:block/venom",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

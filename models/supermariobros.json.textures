@@ -1,0 +1,14 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "supermariobros",
+        "1": "figurebase",
+        "2": "marionosedown",
+        "3": "marionose",
+        "4": "mariohat"
+      },
+      "name": "default"
+    }
+  }
+}

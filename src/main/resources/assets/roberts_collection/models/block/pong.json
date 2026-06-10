@@ -1,0 +1,13 @@
+{
+  "parent": "roberts_collection:custom/pongarcade",
+  "textures": {
+    "all": "roberts_collection:block/pongarcadeicon",
+    "particle": "roberts_collection:block/pongarcadeicon",
+    "1": "roberts_collection:block/figurebase",
+    "2": "roberts_collection:block/pong",
+    "3": "roberts_collection:block/pongscreen",
+    "4": "roberts_collection:block/ponglogo",
+    "missing": "roberts_collection:block/"
+  },
+  "render_type": "cutout"
+}

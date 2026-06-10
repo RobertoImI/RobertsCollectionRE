@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "monika",
+        "1": "figurebase"
+      },
+      "name": "default"
+    }
+  }
+}

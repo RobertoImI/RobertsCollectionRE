@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/jaycearcane",
+  "textures": {
+    "all": "roberts_collection:block/jaycearcaneicon",
+    "particle": "roberts_collection:block/jaycearcaneicon",
+    "0": "roberts_collection:block/jaycearcane",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

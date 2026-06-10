@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "roberts_collection:block/dipper_pines"
+    },
+    "facing=east": {
+      "model": "roberts_collection:block/dipper_pines",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "roberts_collection:block/dipper_pines",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "roberts_collection:block/dipper_pines",
+      "y": 270
+    }
+  }
+}

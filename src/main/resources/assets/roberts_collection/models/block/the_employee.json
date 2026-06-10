@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/theemployee",
+  "textures": {
+    "all": "roberts_collection:block/theemployeeicon",
+    "particle": "roberts_collection:block/theemployeeicon",
+    "0": "roberts_collection:block/theemployee",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

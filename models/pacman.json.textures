@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "1": "figurebase",
+        "2": "pacman"
+      },
+      "name": "default"
+    }
+  }
+}

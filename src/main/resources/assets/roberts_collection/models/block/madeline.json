@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/madelineceleste",
+  "textures": {
+    "all": "roberts_collection:block/madelinecelesteicon",
+    "particle": "roberts_collection:block/madelinecelesteicon",
+    "0": "roberts_collection:block/madelineceleste",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

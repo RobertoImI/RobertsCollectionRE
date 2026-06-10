@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/solairedeastora",
+  "textures": {
+    "all": "roberts_collection:block/solairedeastoraicon",
+    "particle": "roberts_collection:block/solairedeastoraicon",
+    "0": "roberts_collection:block/solairedeastora",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

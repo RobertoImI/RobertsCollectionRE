@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "roberts_collection:block/pomni"
+    },
+    "facing=east": {
+      "model": "roberts_collection:block/pomni",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "roberts_collection:block/pomni",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "roberts_collection:block/pomni",
+      "y": 270
+    }
+  }
+}

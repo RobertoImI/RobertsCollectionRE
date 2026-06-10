@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/johnwick",
+  "textures": {
+    "all": "roberts_collection:block/johnwickicon",
+    "particle": "roberts_collection:block/johnwickicon",
+    "0": "roberts_collection:block/johnwick",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

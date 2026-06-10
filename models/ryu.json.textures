@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "ryu",
+        "1": "figurebase"
+      },
+      "name": "default"
+    }
+  }
+}

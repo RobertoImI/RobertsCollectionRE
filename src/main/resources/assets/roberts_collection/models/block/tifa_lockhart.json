@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/tifalockhart",
+  "textures": {
+    "all": "roberts_collection:block/tifalockharticon",
+    "particle": "roberts_collection:block/tifalockharticon",
+    "0": "roberts_collection:block/tifalockhart",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

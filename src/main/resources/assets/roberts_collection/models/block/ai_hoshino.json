@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/aihoshino",
+  "textures": {
+    "all": "roberts_collection:block/aihoshinoicon",
+    "particle": "roberts_collection:block/aihoshinoicon",
+    "0": "roberts_collection:block/aihoshino",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

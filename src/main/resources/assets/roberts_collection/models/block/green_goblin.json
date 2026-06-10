@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/greengoblin",
+  "textures": {
+    "all": "roberts_collection:block/greengoblinicon",
+    "particle": "roberts_collection:block/greengoblinicon",
+    "0": "roberts_collection:block/greengoblin",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

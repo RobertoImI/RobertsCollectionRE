@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "theoceleste",
+        "1": "figurebase",
+        "2": "theobeard"
+      },
+      "name": "default"
+    }
+  }
+}

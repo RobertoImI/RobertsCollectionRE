@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/samusaran",
+  "textures": {
+    "all": "roberts_collection:block/samusaranicon",
+    "particle": "roberts_collection:block/samusaranicon",
+    "0": "roberts_collection:block/samusaran",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

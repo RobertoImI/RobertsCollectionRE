@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/guymanueldaftpunk",
+  "textures": {
+    "all": "roberts_collection:block/guymanueldaftpunkicon",
+    "particle": "roberts_collection:block/guymanueldaftpunkicon",
+    "0": "roberts_collection:block/guymanueldaftpunk",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

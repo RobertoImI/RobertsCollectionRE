@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "roberts_collection:block/princeof_persia"
+    },
+    "facing=east": {
+      "model": "roberts_collection:block/princeof_persia",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "roberts_collection:block/princeof_persia",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "roberts_collection:block/princeof_persia",
+      "y": 270
+    }
+  }
+}

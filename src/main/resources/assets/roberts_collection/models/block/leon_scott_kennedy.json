@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/leonskennedy",
+  "textures": {
+    "all": "roberts_collection:block/leonskennedyicon",
+    "particle": "roberts_collection:block/leonskennedyicon",
+    "0": "roberts_collection:block/leonskennedy",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

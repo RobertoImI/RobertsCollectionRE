@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "roberts_collection:block/the_employee"
+    },
+    "facing=east": {
+      "model": "roberts_collection:block/the_employee",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "roberts_collection:block/the_employee",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "roberts_collection:block/the_employee",
+      "y": 270
+    }
+  }
+}

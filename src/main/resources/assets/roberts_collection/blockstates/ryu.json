@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "roberts_collection:block/ryu"
+    },
+    "facing=east": {
+      "model": "roberts_collection:block/ryu",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "roberts_collection:block/ryu",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "roberts_collection:block/ryu",
+      "y": 270
+    }
+  }
+}

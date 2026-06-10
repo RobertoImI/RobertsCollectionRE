@@ -1,0 +1,13 @@
+{
+  "parent": "roberts_collection:custom/supermariobros",
+  "textures": {
+    "all": "roberts_collection:block/supermariobrosicon",
+    "particle": "roberts_collection:block/supermariobrosicon",
+    "0": "roberts_collection:block/supermariobros",
+    "1": "roberts_collection:block/figurebase",
+    "2": "roberts_collection:block/marionosedown",
+    "3": "roberts_collection:block/marionose",
+    "4": "roberts_collection:block/mariohat"
+  },
+  "render_type": "cutout"
+}

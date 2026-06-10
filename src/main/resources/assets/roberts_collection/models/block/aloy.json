@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/aloy",
+  "textures": {
+    "all": "roberts_collection:block/aloyicon",
+    "particle": "roberts_collection:block/aloyicon",
+    "0": "roberts_collection:block/aloy",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

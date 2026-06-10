@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/specialalex",
+  "textures": {
+    "all": "roberts_collection:block/specialalexicon",
+    "particle": "roberts_collection:block/specialalexicon",
+    "0": "roberts_collection:block/specialalex",
+    "1": "roberts_collection:block/specialtexture"
+  },
+  "render_type": "cutout"
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/chahaein",
+  "textures": {
+    "all": "roberts_collection:block/chahaeinicon",
+    "particle": "roberts_collection:block/chahaeinicon",
+    "0": "roberts_collection:block/chahaein",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

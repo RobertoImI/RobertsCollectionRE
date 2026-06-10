@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/yujiitadori",
+  "textures": {
+    "all": "roberts_collection:block/yujiitadoriicon",
+    "particle": "roberts_collection:block/yujiitadoriicon",
+    "0": "roberts_collection:block/yujiitadori",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

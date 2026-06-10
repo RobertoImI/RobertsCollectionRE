@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "roberts_collection:block/sonic_the_hedgehog"
+    },
+    "facing=east": {
+      "model": "roberts_collection:block/sonic_the_hedgehog",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "roberts_collection:block/sonic_the_hedgehog",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "roberts_collection:block/sonic_the_hedgehog",
+      "y": 270
+    }
+  }
+}

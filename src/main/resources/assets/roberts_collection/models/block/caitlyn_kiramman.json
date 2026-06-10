@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/caitlynkiramman",
+  "textures": {
+    "all": "roberts_collection:block/caitlynkirammanicon",
+    "particle": "roberts_collection:block/caitlynkirammanicon",
+    "0": "roberts_collection:block/caitlynkiramman",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

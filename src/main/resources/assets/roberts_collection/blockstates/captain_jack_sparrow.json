@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "roberts_collection:block/captain_jack_sparrow"
+    },
+    "facing=east": {
+      "model": "roberts_collection:block/captain_jack_sparrow",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "roberts_collection:block/captain_jack_sparrow",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "roberts_collection:block/captain_jack_sparrow",
+      "y": 270
+    }
+  }
+}

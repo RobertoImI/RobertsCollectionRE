@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "chunli",
+        "1": "figurebase"
+      },
+      "name": "default"
+    }
+  }
+}

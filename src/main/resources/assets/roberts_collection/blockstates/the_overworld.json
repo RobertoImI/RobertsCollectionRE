@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "roberts_collection:block/the_overworld"
+    },
+    "facing=east": {
+      "model": "roberts_collection:block/the_overworld",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "roberts_collection:block/the_overworld",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "roberts_collection:block/the_overworld",
+      "y": 270
+    }
+  }
+}

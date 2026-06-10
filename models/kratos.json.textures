@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "kratos",
+        "1": "figurebase",
+        "3": "leviathankratosaxe"
+      },
+      "name": "default"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/walterwhite",
+  "textures": {
+    "all": "roberts_collection:block/walterwhiteicon",
+    "particle": "roberts_collection:block/walterwhiteicon",
+    "0": "roberts_collection:block/walterwhite",
+    "1": "roberts_collection:block/specialtexture"
+  },
+  "render_type": "cutout"
+}

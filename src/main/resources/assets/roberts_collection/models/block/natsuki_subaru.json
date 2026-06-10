@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/natsukisubarurezero",
+  "textures": {
+    "all": "roberts_collection:block/natsukisubarurezeroicon",
+    "particle": "roberts_collection:block/natsukisubarurezeroicon",
+    "0": "roberts_collection:block/natsukisubarurezero",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

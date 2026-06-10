@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "isaacclarke",
+        "1": "figurebase"
+      },
+      "name": "default"
+    }
+  }
+}

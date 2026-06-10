@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/ghostmw",
+  "textures": {
+    "all": "roberts_collection:block/ghostmwicon",
+    "particle": "roberts_collection:block/ghostmwicon",
+    "0": "roberts_collection:block/ghostmw",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

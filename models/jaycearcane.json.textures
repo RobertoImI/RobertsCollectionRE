@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "jaycearcane",
+        "1": "figurebase"
+      },
+      "name": "default"
+    }
+  }
+}

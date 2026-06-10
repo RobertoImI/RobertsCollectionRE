@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/specialsteve",
+  "textures": {
+    "all": "roberts_collection:block/specialsteveicon",
+    "particle": "roberts_collection:block/specialsteveicon",
+    "0": "roberts_collection:block/specialsteve",
+    "1": "roberts_collection:block/specialtexture"
+  },
+  "render_type": "cutout"
+}

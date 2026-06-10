@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "15thanniversaryoverworld",
+        "1": "specialtexture"
+      },
+      "name": "default"
+    }
+  }
+}

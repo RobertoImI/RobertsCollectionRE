@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "1": "collectionbox1"
+      },
+      "name": "default"
+    }
+  }
+}

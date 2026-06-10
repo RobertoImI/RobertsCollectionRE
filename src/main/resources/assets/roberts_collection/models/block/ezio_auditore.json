@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/ezioauditore",
+  "textures": {
+    "all": "roberts_collection:block/ezioauditoreicon",
+    "particle": "roberts_collection:block/ezioauditoreicon",
+    "0": "roberts_collection:block/ezioauditore",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

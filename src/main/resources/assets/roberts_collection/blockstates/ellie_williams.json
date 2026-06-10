@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "roberts_collection:block/ellie_williams"
+    },
+    "facing=east": {
+      "model": "roberts_collection:block/ellie_williams",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "roberts_collection:block/ellie_williams",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "roberts_collection:block/ellie_williams",
+      "y": 270
+    }
+  }
+}

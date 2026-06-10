@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/masterchief",
+  "textures": {
+    "all": "roberts_collection:block/masterchieficon",
+    "particle": "roberts_collection:block/masterchieficon",
+    "0": "roberts_collection:block/masterchief",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

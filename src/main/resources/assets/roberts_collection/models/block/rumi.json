@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/rumikpopdemonhunters",
+  "textures": {
+    "all": "roberts_collection:block/rumikpopdemonhuntersicon",
+    "particle": "roberts_collection:block/rumikpopdemonhuntersicon",
+    "0": "roberts_collection:block/rumikpopdemonhunters",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

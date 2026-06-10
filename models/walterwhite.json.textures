@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "walterwhite",
+        "1": "specialtexture"
+      },
+      "name": "default"
+    }
+  }
+}

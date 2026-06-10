@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "roberts_collection:block/denji"
+    },
+    "facing=east": {
+      "model": "roberts_collection:block/denji",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "roberts_collection:block/denji",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "roberts_collection:block/denji",
+      "y": 270
+    }
+  }
+}

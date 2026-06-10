@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/mabelpines",
+  "textures": {
+    "all": "roberts_collection:block/mabelpinesicon",
+    "particle": "roberts_collection:block/mabelpinesicon",
+    "0": "roberts_collection:block/mabelpines",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "megumifushiguro",
+        "1": "figurebase"
+      },
+      "name": "default"
+    }
+  }
+}

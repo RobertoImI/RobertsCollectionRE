@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/nobarakugisaki",
+  "textures": {
+    "all": "roberts_collection:block/nobarakugisakiicon",
+    "particle": "roberts_collection:block/nobarakugisakiicon",
+    "0": "roberts_collection:block/nobarakugisaki",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "samusaran",
+        "1": "figurebase"
+      },
+      "name": "default"
+    }
+  }
+}

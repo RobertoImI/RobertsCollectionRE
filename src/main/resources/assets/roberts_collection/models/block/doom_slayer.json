@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/doomslayer",
+  "textures": {
+    "all": "roberts_collection:block/doomslayericon",
+    "particle": "roberts_collection:block/doomslayericon",
+    "0": "roberts_collection:block/doomslayer",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

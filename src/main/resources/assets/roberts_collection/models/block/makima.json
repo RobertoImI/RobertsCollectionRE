@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/makimachm",
+  "textures": {
+    "all": "roberts_collection:block/makimachmicon",
+    "particle": "roberts_collection:block/makimachmicon",
+    "0": "roberts_collection:block/makimachm",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

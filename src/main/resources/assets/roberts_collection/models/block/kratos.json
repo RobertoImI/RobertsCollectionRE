@@ -1,0 +1,11 @@
+{
+  "parent": "roberts_collection:custom/kratos",
+  "textures": {
+    "all": "roberts_collection:block/kratosicon",
+    "particle": "roberts_collection:block/kratosicon",
+    "0": "roberts_collection:block/kratos",
+    "1": "roberts_collection:block/figurebase",
+    "3": "roberts_collection:block/leviathankratosaxe"
+  },
+  "render_type": "cutout"
+}

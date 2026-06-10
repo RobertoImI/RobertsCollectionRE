@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "roberts_collection:blocks/leon_scott_kennedy",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "roberts_collection:leon_scott_kennedy"
+        }
+      ]
+    }
+  ]
+}

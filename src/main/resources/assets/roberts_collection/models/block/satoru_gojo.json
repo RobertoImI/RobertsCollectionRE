@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/satorugojo",
+  "textures": {
+    "all": "roberts_collection:block/satorugojoicon",
+    "particle": "roberts_collection:block/satorugojoicon",
+    "0": "roberts_collection:block/satorugojo",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}
