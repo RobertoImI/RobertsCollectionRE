@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/fern",
+  "textures": {
+    "all": "roberts_collection:block/fernicon",
+    "particle": "roberts_collection:block/fernicon",
+    "0": "roberts_collection:block/fern",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

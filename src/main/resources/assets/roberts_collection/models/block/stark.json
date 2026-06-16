@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/stark",
+  "textures": {
+    "all": "roberts_collection:block/starkicon",
+    "particle": "roberts_collection:block/starkicon",
+    "0": "roberts_collection:block/stark",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

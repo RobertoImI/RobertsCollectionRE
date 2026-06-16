@@ -104,6 +104,13 @@ public class RobertsCollectionModItems {
 	public static final RegistryObject<Item> THOMAS_BANGALTER = block(RobertsCollectionModBlocks.THOMAS_BANGALTER);
 	public static final RegistryObject<Item> GUY_MANUEL = block(RobertsCollectionModBlocks.GUY_MANUEL);
 	public static final RegistryObject<Item> SPIDER_MAN = block(RobertsCollectionModBlocks.SPIDER_MAN);
+	public static final RegistryObject<Item> FRIEREN = block(RobertsCollectionModBlocks.FRIEREN);
+	public static final RegistryObject<Item> FERN = block(RobertsCollectionModBlocks.FERN);
+	public static final RegistryObject<Item> STARK = block(RobertsCollectionModBlocks.STARK);
+	public static final RegistryObject<Item> HIMMEL = block(RobertsCollectionModBlocks.HIMMEL);
+	public static final RegistryObject<Item> SEONG_GI_HUN = block(RobertsCollectionModBlocks.SEONG_GI_HUN);
+	public static final RegistryObject<Item> KANG_SAE_BYEOK = block(RobertsCollectionModBlocks.KANG_SAE_BYEOK);
+	public static final RegistryObject<Item> FRONT_MAN = block(RobertsCollectionModBlocks.FRONT_MAN);
 
 	// Start of user code block custom items
 	// End of user code block custom items

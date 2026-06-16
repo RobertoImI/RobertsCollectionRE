@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/kangsaebyeokplayer067",
+  "textures": {
+    "all": "roberts_collection:block/kangsaebyeokplayer067icon",
+    "particle": "roberts_collection:block/kangsaebyeokplayer067icon",
+    "0": "roberts_collection:block/kangsaebyeokplayer067",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

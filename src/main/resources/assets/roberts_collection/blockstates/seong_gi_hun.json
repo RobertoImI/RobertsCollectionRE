@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "roberts_collection:block/seong_gi_hun"
+    },
+    "facing=east": {
+      "model": "roberts_collection:block/seong_gi_hun",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "roberts_collection:block/seong_gi_hun",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "roberts_collection:block/seong_gi_hun",
+      "y": 270
+    }
+  }
+}

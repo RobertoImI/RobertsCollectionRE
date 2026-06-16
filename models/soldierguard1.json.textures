@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "soldierguard1",
+        "1": "figurebase"
+      },
+      "name": "default"
+    }
+  }
+}

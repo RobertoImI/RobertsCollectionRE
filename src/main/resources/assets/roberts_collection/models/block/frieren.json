@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/frieren",
+  "textures": {
+    "all": "roberts_collection:block/frierenicon",
+    "particle": "roberts_collection:block/frierenicon",
+    "0": "roberts_collection:block/frieren",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

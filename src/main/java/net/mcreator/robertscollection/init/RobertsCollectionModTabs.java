@@ -106,5 +106,12 @@ public class RobertsCollectionModTabs {
 				tabData.accept(RobertsCollectionModBlocks.THOMAS_BANGALTER.get().asItem());
 				tabData.accept(RobertsCollectionModBlocks.GUY_MANUEL.get().asItem());
 				tabData.accept(RobertsCollectionModBlocks.SPIDER_MAN.get().asItem());
+				tabData.accept(RobertsCollectionModBlocks.FRIEREN.get().asItem());
+				tabData.accept(RobertsCollectionModBlocks.FERN.get().asItem());
+				tabData.accept(RobertsCollectionModBlocks.STARK.get().asItem());
+				tabData.accept(RobertsCollectionModBlocks.HIMMEL.get().asItem());
+				tabData.accept(RobertsCollectionModBlocks.SEONG_GI_HUN.get().asItem());
+				tabData.accept(RobertsCollectionModBlocks.KANG_SAE_BYEOK.get().asItem());
+				tabData.accept(RobertsCollectionModBlocks.FRONT_MAN.get().asItem());
 			}).build());
 }

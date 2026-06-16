@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/seonggihunplayer456",
+  "textures": {
+    "all": "roberts_collection:block/seonggihunplayer456icon",
+    "particle": "roberts_collection:block/seonggihunplayer456icon",
+    "0": "roberts_collection:block/seonggihunplayer456",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

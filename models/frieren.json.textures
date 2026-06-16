@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "frieren",
+        "1": "figurebase"
+      },
+      "name": "default"
+    }
+  }
+}

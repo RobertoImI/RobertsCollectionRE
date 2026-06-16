@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "kangsaebyeokplayer067",
+        "1": "figurebase"
+      },
+      "name": "default"
+    }
+  }
+}

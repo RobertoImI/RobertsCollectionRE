@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/himmel",
+  "textures": {
+    "all": "roberts_collection:block/himmelicon",
+    "particle": "roberts_collection:block/himmelicon",
+    "0": "roberts_collection:block/himmel",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

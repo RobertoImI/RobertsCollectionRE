@@ -1874,6 +1874,125 @@
         ]
       },
       "path": "~/Collectibles"
+    },
+    {
+      "name": "Frieren",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "frieren",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/roberts_collection/models/item/frieren.json",
+          "src/main/resources/assets/roberts_collection/blockstates/frieren.json",
+          "src/main/resources/data/roberts_collection/loot_tables/blocks/frieren.json",
+          "src/main/java/net/mcreator/robertscollection/block/FrierenBlock.java",
+          "src/main/resources/assets/roberts_collection/models/block/frieren.json"
+        ]
+      },
+      "path": "~/Collectibles"
+    },
+    {
+      "name": "Fern",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fern",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/roberts_collection/loot_tables/blocks/fern.json",
+          "src/main/resources/assets/roberts_collection/models/block/fern.json",
+          "src/main/java/net/mcreator/robertscollection/block/FernBlock.java",
+          "src/main/resources/assets/roberts_collection/models/item/fern.json",
+          "src/main/resources/assets/roberts_collection/blockstates/fern.json"
+        ]
+      },
+      "path": "~/Collectibles"
+    },
+    {
+      "name": "Stark",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "stark",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/roberts_collection/blockstates/stark.json",
+          "src/main/resources/assets/roberts_collection/models/item/stark.json",
+          "src/main/resources/data/roberts_collection/loot_tables/blocks/stark.json",
+          "src/main/resources/assets/roberts_collection/models/block/stark.json",
+          "src/main/java/net/mcreator/robertscollection/block/StarkBlock.java"
+        ]
+      },
+      "path": "~/Collectibles"
+    },
+    {
+      "name": "Himmel",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "himmel",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/roberts_collection/models/item/himmel.json",
+          "src/main/resources/assets/roberts_collection/models/block/himmel.json",
+          "src/main/resources/assets/roberts_collection/blockstates/himmel.json",
+          "src/main/java/net/mcreator/robertscollection/block/HimmelBlock.java",
+          "src/main/resources/data/roberts_collection/loot_tables/blocks/himmel.json"
+        ]
+      },
+      "path": "~/Collectibles"
+    },
+    {
+      "name": "SeongGiHun",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "seong_gi_hun",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/roberts_collection/loot_tables/blocks/seong_gi_hun.json",
+          "src/main/resources/assets/roberts_collection/models/item/seong_gi_hun.json",
+          "src/main/java/net/mcreator/robertscollection/block/SeongGiHunBlock.java",
+          "src/main/resources/assets/roberts_collection/models/block/seong_gi_hun.json",
+          "src/main/resources/assets/roberts_collection/blockstates/seong_gi_hun.json"
+        ]
+      },
+      "path": "~/Collectibles"
+    },
+    {
+      "name": "KangSaeByeok",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "kang_sae_byeok",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/roberts_collection/models/block/kang_sae_byeok.json",
+          "src/main/resources/data/roberts_collection/loot_tables/blocks/kang_sae_byeok.json",
+          "src/main/resources/assets/roberts_collection/blockstates/kang_sae_byeok.json",
+          "src/main/java/net/mcreator/robertscollection/block/KangSaeByeokBlock.java",
+          "src/main/resources/assets/roberts_collection/models/item/kang_sae_byeok.json"
+        ]
+      },
+      "path": "~/Collectibles"
+    },
+    {
+      "name": "FrontMan",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "front_man",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/roberts_collection/blockstates/front_man.json",
+          "src/main/resources/assets/roberts_collection/models/item/front_man.json",
+          "src/main/resources/assets/roberts_collection/models/block/front_man.json",
+          "src/main/java/net/mcreator/robertscollection/block/FrontManBlock.java",
+          "src/main/resources/data/roberts_collection/loot_tables/blocks/front_man.json"
+        ]
+      },
+      "path": "~/Collectibles"
     }
   ],
   "variable_elements": [
@@ -2090,7 +2209,14 @@
       "Venom",
       "ThomasBangalter",
       "GuyManuel",
-      "SpiderMan"
+      "SpiderMan",
+      "Frieren",
+      "Fern",
+      "Stark",
+      "Himmel",
+      "SeongGiHun",
+      "KangSaeByeok",
+      "FrontMan"
     ]
   },
   "language_map": {
@@ -2284,7 +2410,21 @@
       "block.roberts_collection.guy_manuel.description_0": "§5Collectible",
       "block.roberts_collection.guy_manuel": "Guy-Manuel de Homem-Christo ",
       "block.roberts_collection.spider_man": "Spider-Man",
-      "block.roberts_collection.spider_man.description_0": "§5Collectible"
+      "block.roberts_collection.spider_man.description_0": "§5Collectible",
+      "block.roberts_collection.frieren": "Frieren",
+      "block.roberts_collection.frieren.description_0": "§2Collectible",
+      "block.roberts_collection.fern": "Fern",
+      "block.roberts_collection.fern.description_0": "§2Collectible",
+      "block.roberts_collection.stark.description_0": "§2Collectible",
+      "block.roberts_collection.stark": "Stark",
+      "block.roberts_collection.himmel.description_0": "§2Collectible",
+      "block.roberts_collection.himmel": "Himmel",
+      "block.roberts_collection.seong_gi_hun": "Seong Gi-hun Player 456",
+      "block.roberts_collection.seong_gi_hun.description_0": "§2Collectible",
+      "block.roberts_collection.kang_sae_byeok": "Kang Sae-byeok Player 067",
+      "block.roberts_collection.kang_sae_byeok.description_0": "§2Collectible",
+      "block.roberts_collection.front_man": "Front Man",
+      "block.roberts_collection.front_man.description_0": "§2Collectible"
     },
     "es_es": {
       "block.roberts_collection.sonic_the_hedgehog.description_0": "§6Coleccionable",
@@ -2445,7 +2585,7 @@
       "block.roberts_collection.jayce.description_0": "§5Coleccionable",
       "en_us": "",
       "block.roberts_collection.collection_box_4.description_0": "Contains a random collector\u0027s figure",
-      "block.roberts_collection.collection_box_4": "§cCaja de Coleccionable Set #4",
+      "block.roberts_collection.collection_box_4": "§5Caja de Coleccionable Set #4",
       "gui.roberts_collection.gui_collection_4.label_roberts_collection_box_1": "Robert\u0027s Collection Caja 4",
       "gui.roberts_collection.gui_collection_4.button_open_box": "Abrir Caja",
       "block.roberts_collection.saitama": "San • Princess Mononoke",
@@ -2477,7 +2617,21 @@
       "block.roberts_collection.guy_manuel.description_0": "§5Collectible",
       "block.roberts_collection.guy_manuel": "Thomas Bangalter",
       "block.roberts_collection.spider_man": "Semibot",
-      "block.roberts_collection.spider_man.description_0": "§5Collectible"
+      "block.roberts_collection.spider_man.description_0": "§5Collectible",
+      "block.roberts_collection.frieren": "Spider-Man",
+      "block.roberts_collection.frieren.description_0": "§5Collectible",
+      "block.roberts_collection.fern": "Frieren",
+      "block.roberts_collection.fern.description_0": "§2Collectible",
+      "block.roberts_collection.stark.description_0": "§2Collectible",
+      "block.roberts_collection.stark": "Fern",
+      "block.roberts_collection.himmel.description_0": "§2Collectible",
+      "block.roberts_collection.himmel": "Stark",
+      "block.roberts_collection.seong_gi_hun": "Seong Gi-hun Jugador 456",
+      "block.roberts_collection.seong_gi_hun.description_0": "§2Coleccionable",
+      "block.roberts_collection.kang_sae_byeok": "Kang Sae-byeok Jugadora 067",
+      "block.roberts_collection.kang_sae_byeok.description_0": "§2Coleccionable",
+      "block.roberts_collection.front_man": "El Líder",
+      "block.roberts_collection.front_man.description_0": "§2Coleccionable"
     },
     "es_mx": {
       "block.roberts_collection.sonic_the_hedgehog.description_0": "§6Coleccionable",
@@ -2638,7 +2792,7 @@
       "block.roberts_collection.jayce.description_0": "§5Coleccionable",
       "en_us": "",
       "block.roberts_collection.collection_box_4.description_0": "Contains a random collector\u0027s figure",
-      "block.roberts_collection.collection_box_4": "§cCaja de Coleccionable Set #4",
+      "block.roberts_collection.collection_box_4": "§5Caja de Coleccionable Set #4",
       "gui.roberts_collection.gui_collection_4.label_roberts_collection_box_1": "Robert\u0027s Collection Box 4",
       "gui.roberts_collection.gui_collection_4.button_open_box": "Abrir Caja",
       "block.roberts_collection.saitama": "San • Princess Mononoke",
@@ -2670,7 +2824,21 @@
       "block.roberts_collection.guy_manuel.description_0": "§5Collectible",
       "block.roberts_collection.guy_manuel": "Thomas Bangalter",
       "block.roberts_collection.spider_man": "Semibot",
-      "block.roberts_collection.spider_man.description_0": "§5Collectible"
+      "block.roberts_collection.spider_man.description_0": "§5Collectible",
+      "block.roberts_collection.frieren": "Spider-Man",
+      "block.roberts_collection.frieren.description_0": "§5Collectible",
+      "block.roberts_collection.fern": "Frieren",
+      "block.roberts_collection.fern.description_0": "§2Collectible",
+      "block.roberts_collection.stark.description_0": "§2Collectible",
+      "block.roberts_collection.stark": "Fern",
+      "block.roberts_collection.himmel.description_0": "§2Collectible",
+      "block.roberts_collection.himmel": "Stark",
+      "block.roberts_collection.seong_gi_hun": "Seong Gi-hun Jugador 456",
+      "block.roberts_collection.seong_gi_hun.description_0": "§2Collectible",
+      "block.roberts_collection.kang_sae_byeok": "Kang Sae-byeok Jugadora 067",
+      "block.roberts_collection.kang_sae_byeok.description_0": "§2Collectible",
+      "block.roberts_collection.front_man": "El Líder",
+      "block.roberts_collection.front_man.description_0": "§2Coleccionable"
     }
   },
   "metadata": {

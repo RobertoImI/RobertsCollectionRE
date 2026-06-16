@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/frontman",
+  "textures": {
+    "all": "roberts_collection:block/frontmanicon",
+    "particle": "roberts_collection:block/frontmanicon",
+    "0": "roberts_collection:block/frontman",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}
