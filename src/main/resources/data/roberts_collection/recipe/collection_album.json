@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:book"
+    },
+    {
+      "tag": "roberts_collection:figures"
+    }
+  ],
+  "result": {
+    "id": "roberts_collection:collection_album",
+    "count": 1
+  }
+}

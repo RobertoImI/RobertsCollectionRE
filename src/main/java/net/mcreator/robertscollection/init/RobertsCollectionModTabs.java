@@ -3,8 +3,8 @@
  */
 package net.mcreator.robertscollection.init;
 
-import net.minecraftforge.registries.RegistryObject;
-import net.minecraftforge.registries.DeferredRegister;
+import net.neoforged.neoforge.registries.DeferredHolder;
+import net.neoforged.neoforge.registries.DeferredRegister;
 
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.CreativeModeTab;
@@ -15,7 +15,7 @@ import net.mcreator.robertscollection.RobertsCollectionMod;
 
 public class RobertsCollectionModTabs {
 	public static final DeferredRegister<CreativeModeTab> REGISTRY = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, RobertsCollectionMod.MODID);
-	public static final RegistryObject<CreativeModeTab> ROBERTS_COLLECTION_TAB = REGISTRY.register("roberts_collection_tab",
+	public static final DeferredHolder<CreativeModeTab, CreativeModeTab> ROBERTS_COLLECTION_TAB = REGISTRY.register("roberts_collection_tab",
 			() -> CreativeModeTab.builder().title(Component.translatable("item_group.roberts_collection.roberts_collection_tab")).icon(() -> new ItemStack(RobertsCollectionModBlocks.VAULT_BOY.get())).displayItems((parameters, tabData) -> {
 				tabData.accept(RobertsCollectionModBlocks.COLLECTION_BOX_1.get().asItem());
 				tabData.accept(RobertsCollectionModBlocks.CRASH_BANDICOOT.get().asItem());

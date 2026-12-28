@@ -25,7 +25,7 @@ public class CollectionAlbumItem extends Item {
     }
 
     @Override
-    public void appendHoverText(ItemStack stack, Level level, List<Component> lines, TooltipFlag flag) {
+    public void appendHoverText(ItemStack stack, Item.TooltipContext context, List<Component> lines, TooltipFlag flag) {
         lines.add(Component.translatable("item.roberts_collection.collection_album.description_0").withStyle(ChatFormatting.GRAY));
     }
 }

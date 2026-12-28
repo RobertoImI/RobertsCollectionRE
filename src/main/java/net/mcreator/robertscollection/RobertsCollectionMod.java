@@ -1,89 +1,50 @@
 package net.mcreator.robertscollection;
 
-import org.apache.logging.log4j.Logger;
 import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
 
-import net.minecraftforge.network.simple.SimpleChannel;
-import net.minecraftforge.network.NetworkRegistry;
-import net.minecraftforge.network.NetworkEvent;
-import net.minecraftforge.fml.util.thread.SidedThreadGroups;
-import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
-import net.minecraftforge.fml.common.Mod;
-import net.minecraftforge.eventbus.api.SubscribeEvent;
-import net.minecraftforge.eventbus.api.IEventBus;
-import net.minecraftforge.event.TickEvent;
-import net.minecraftforge.common.MinecraftForge;
+import net.neoforged.bus.api.IEventBus;
+import net.neoforged.fml.common.Mod;
+import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
+import net.neoforged.neoforge.network.registration.PayloadRegistrar;
 
-import net.minecraft.resources.ResourceLocation;
-import net.minecraft.network.FriendlyByteBuf;
-
-import net.mcreator.robertscollection.init.RobertsCollectionModTabs;
-import net.mcreator.robertscollection.init.RobertsCollectionModMenus;
-import net.mcreator.robertscollection.init.RobertsCollectionModItems;
+import net.mcreator.robertscollection.catalog.item.RCCatalogItems;
+import net.mcreator.robertscollection.catalog.network.RCCatalogSyncMessage;
+import net.mcreator.robertscollection.catalog.network.RCCatalogToggleMessage;
 import net.mcreator.robertscollection.init.RobertsCollectionModBlocks;
+import net.mcreator.robertscollection.init.RobertsCollectionModItems;
+import net.mcreator.robertscollection.init.RobertsCollectionModMenus;
+import net.mcreator.robertscollection.init.RobertsCollectionModTabs;
+import net.mcreator.robertscollection.network.GUICollection1ButtonMessage;
+import net.mcreator.robertscollection.network.GUICollection2ButtonMessage;
+import net.mcreator.robertscollection.network.GUICollection3ButtonMessage;
+import net.mcreator.robertscollection.network.GUICollection4ButtonMessage;
+import net.mcreator.robertscollection.network.GUICollection5ButtonMessage;
 
-import java.util.function.Supplier;
-import java.util.function.Function;
-import java.util.function.BiConsumer;
-import java.util.concurrent.ConcurrentLinkedQueue;
-import java.util.List;
-import java.util.Collection;
-import java.util.ArrayList;
-import java.util.AbstractMap;
-
-@Mod("roberts_collection")
+@Mod(RobertsCollectionMod.MODID)
 public class RobertsCollectionMod {
 	public static final Logger LOGGER = LogManager.getLogger(RobertsCollectionMod.class);
 	public static final String MODID = "roberts_collection";
-
-	public RobertsCollectionMod(FMLJavaModLoadingContext context) {
-		// Start of user code block mod constructor
-		// End of user code block mod constructor
-		MinecraftForge.EVENT_BUS.register(this);
-		IEventBus bus = context.getModEventBus();
-
-		RobertsCollectionModBlocks.REGISTRY.register(bus);
-
-		RobertsCollectionModItems.REGISTRY.register(bus);
-
-		RobertsCollectionModTabs.REGISTRY.register(bus);
-
-		RobertsCollectionModMenus.REGISTRY.register(bus);
-
-		// Start of user code block mod init
-		net.mcreator.robertscollection.catalog.item.RCCatalogItems.REGISTRY.register(bus);
-		// End of user code block mod init
-	}
-
-	// Start of user code block mod methods
-	// End of user code block mod methods
+	// Client and server must use the same number. Raise it when a message changes.
 	private static final String PROTOCOL_VERSION = "2";
-	public static final SimpleChannel PACKET_HANDLER = NetworkRegistry.newSimpleChannel(ResourceLocation.fromNamespaceAndPath(MODID, MODID), () -> PROTOCOL_VERSION, PROTOCOL_VERSION::equals, PROTOCOL_VERSION::equals);
-	private static int messageID = 0;
 
-	public static <T> void addNetworkMessage(Class<T> messageType, BiConsumer<T, FriendlyByteBuf> encoder, Function<FriendlyByteBuf, T> decoder, BiConsumer<T, Supplier<NetworkEvent.Context>> messageConsumer) {
-		PACKET_HANDLER.registerMessage(messageID, messageType, encoder, decoder, messageConsumer);
-		messageID++;
+	public RobertsCollectionMod(IEventBus modEventBus) {
+		RobertsCollectionModBlocks.REGISTRY.register(modEventBus);
+		RobertsCollectionModItems.REGISTRY.register(modEventBus);
+		RobertsCollectionModTabs.REGISTRY.register(modEventBus);
+		RobertsCollectionModMenus.REGISTRY.register(modEventBus);
+		RCCatalogItems.REGISTRY.register(modEventBus);
+		modEventBus.addListener(RobertsCollectionMod::registerNetworking);
 	}
 
-	private static final Collection<AbstractMap.SimpleEntry<Runnable, Integer>> workQueue = new ConcurrentLinkedQueue<>();
-
-	public static void queueServerWork(int tick, Runnable action) {
-		if (Thread.currentThread().getThreadGroup() == SidedThreadGroups.SERVER)
-			workQueue.add(new AbstractMap.SimpleEntry<>(action, tick));
-	}
-
-	@SubscribeEvent
-	public void tick(TickEvent.ServerTickEvent event) {
-		if (event.phase == TickEvent.Phase.END) {
-			List<AbstractMap.SimpleEntry<Runnable, Integer>> actions = new ArrayList<>();
-			workQueue.forEach(work -> {
-				work.setValue(work.getValue() - 1);
-				if (work.getValue() == 0)
-					actions.add(work);
-			});
-			actions.forEach(e -> e.getKey().run());
-			workQueue.removeAll(actions);
-		}
+	private static void registerNetworking(RegisterPayloadHandlersEvent event) {
+		PayloadRegistrar registrar = event.registrar(PROTOCOL_VERSION);
+		registrar.playToServer(GUICollection1ButtonMessage.TYPE, GUICollection1ButtonMessage.STREAM_CODEC, GUICollection1ButtonMessage::handleData);
+		registrar.playToServer(GUICollection2ButtonMessage.TYPE, GUICollection2ButtonMessage.STREAM_CODEC, GUICollection2ButtonMessage::handleData);
+		registrar.playToServer(GUICollection3ButtonMessage.TYPE, GUICollection3ButtonMessage.STREAM_CODEC, GUICollection3ButtonMessage::handleData);
+		registrar.playToServer(GUICollection4ButtonMessage.TYPE, GUICollection4ButtonMessage.STREAM_CODEC, GUICollection4ButtonMessage::handleData);
+		registrar.playToServer(GUICollection5ButtonMessage.TYPE, GUICollection5ButtonMessage.STREAM_CODEC, GUICollection5ButtonMessage::handleData);
+		registrar.playToServer(RCCatalogToggleMessage.TYPE, RCCatalogToggleMessage.STREAM_CODEC, RCCatalogToggleMessage::handleData);
+		registrar.playToClient(RCCatalogSyncMessage.TYPE, RCCatalogSyncMessage.STREAM_CODEC, RCCatalogSyncMessage::handleData);
 	}
 }

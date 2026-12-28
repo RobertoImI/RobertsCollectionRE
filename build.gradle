@@ -1,29 +1,23 @@
 plugins {
-    id 'eclipse'
-    id 'net.neoforged.moddev.legacyforge' version '2.0.96'
+    id 'java'
+    id 'net.neoforged.moddev' version '2.0.140'
 }
 
-version = '3.0.0-forge-1.20.1'
+version = '3.0.0-neoforge-1.21.1'
 base.archivesName = "roberts_collection"
 
-java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 
-legacyForge {
-    version = "1.20.1-47.4.0"
+neoForge {
+    version = "21.1.219"
 
     runs {
         client {
             client()
-
-            def mcreatorJvmOptions = System.getenv('MCREATOR_JVM_OPTIONS')
-            if (mcreatorJvmOptions) {
-                mcreatorJvmOptions.split("\\s+").findAll { it.trim() }.each { arg ->
-                    jvmArgument(arg)
-                }
-            }
         }
         server {
             server()
+            programArgument '--nogui'
         }
 
         configureEach {
@@ -33,7 +27,7 @@ legacyForge {
     }
 
     mods {
-        mcreator {
+        roberts_collection {
             sourceSet sourceSets.main
         }
     }
@@ -42,5 +36,3 @@ legacyForge {
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8' // Use the UTF-8 charset for Java compilation
 }
-
-apply from: 'mcreator.gradle'

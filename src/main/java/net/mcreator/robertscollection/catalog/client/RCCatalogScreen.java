@@ -11,7 +11,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.util.FormattedCharSequence;
 import net.minecraft.world.item.ItemStack;
-import net.mcreator.robertscollection.RobertsCollectionMod;
+import net.neoforged.neoforge.network.PacketDistributor;
 import net.mcreator.robertscollection.catalog.RCCatalogCategory;
 import net.mcreator.robertscollection.catalog.RCCatalogFigure;
 import net.mcreator.robertscollection.catalog.RCCatalogRegistry;
@@ -53,7 +53,8 @@ public class RCCatalogScreen extends Screen {
 
     @Override
     public void render(GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
-        renderBackground(graphics);
+        // Same dark background as in 1.20.1, without the blur added by newer versions.
+        renderTransparentBackground(graphics);
         RenderSystem.enableBlend();
         graphics.blit(BACKGROUND, panelX, panelY, 0, 0, panelWidth, panelHeight, 1920, 1080);
         graphics.fill(panelX, panelY, panelX + panelWidth, panelY + panelHeight, 0x66000000);
@@ -152,7 +153,7 @@ public class RCCatalogScreen extends Screen {
         // Figures that were never obtained cannot be marked. The server checks it too.
         if (!RCCatalogClientState.discovered(figure.id())) return;
         if (!RCCatalogClientState.owns(figure.id())) {
-            RobertsCollectionMod.PACKET_HANDLER.sendToServer(new RCCatalogToggleMessage(figure.id(), true));
+            PacketDistributor.sendToServer(new RCCatalogToggleMessage(figure.id(), true));
             return;
         }
         confirming = figure;
@@ -236,7 +237,7 @@ public class RCCatalogScreen extends Screen {
     private boolean clickConfirm(double mouseX, double mouseY) {
         ConfirmLayout popup = confirmLayout();
         if (inside(mouseX, mouseY, popup.yesX(), popup.buttonY(), popup.buttonWidth(), 20)) {
-            RobertsCollectionMod.PACKET_HANDLER.sendToServer(new RCCatalogToggleMessage(confirming.id(), false));
+            PacketDistributor.sendToServer(new RCCatalogToggleMessage(confirming.id(), false));
             confirming = null;
             playClick();
         } else if (inside(mouseX, mouseY, popup.noX(), popup.buttonY(), popup.buttonWidth(), 20)) {
@@ -263,10 +264,10 @@ public class RCCatalogScreen extends Screen {
     }
 
     @Override
-    public boolean mouseScrolled(double mouseX, double mouseY, double delta) {
+    public boolean mouseScrolled(double mouseX, double mouseY, double scrollX, double scrollY) {
         if (confirming != null) return true;
-        if (inside(mouseX, mouseY, gridX, gridY, gridWidth, gridHeight)) { scroll -= (int) (delta * 24); clampScroll(); return true; }
-        return super.mouseScrolled(mouseX, mouseY, delta);
+        if (inside(mouseX, mouseY, gridX, gridY, gridWidth, gridHeight)) { scroll -= (int) (scrollY * 24); clampScroll(); return true; }
+        return super.mouseScrolled(mouseX, mouseY, scrollX, scrollY);
     }
 
     private RCCatalogFigure figureAt(double mouseX, double mouseY) {

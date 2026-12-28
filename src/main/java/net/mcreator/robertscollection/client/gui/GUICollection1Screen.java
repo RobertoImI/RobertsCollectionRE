@@ -1,5 +1,7 @@
 package net.mcreator.robertscollection.client.gui;
 
+import net.neoforged.neoforge.network.PacketDistributor;
+
 import net.minecraft.world.level.Level;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.player.Inventory;
@@ -11,16 +13,13 @@ import net.minecraft.client.gui.GuiGraphics;
 
 import net.mcreator.robertscollection.world.inventory.GUICollection1Menu;
 import net.mcreator.robertscollection.network.GUICollection1ButtonMessage;
-import net.mcreator.robertscollection.init.RobertsCollectionModScreens;
-import net.mcreator.robertscollection.RobertsCollectionMod;
 
 import com.mojang.blaze3d.systems.RenderSystem;
 
-public class GUICollection1Screen extends AbstractContainerScreen<GUICollection1Menu> implements RobertsCollectionModScreens.ScreenAccessor {
+public class GUICollection1Screen extends AbstractContainerScreen<GUICollection1Menu> {
 	private final Level world;
 	private final int x, y, z;
 	private final Player entity;
-	private boolean menuStateUpdateActive = false;
 	Button button_open_box;
 
 	public GUICollection1Screen(GUICollection1Menu container, Inventory inventory, Component text) {
@@ -34,17 +33,10 @@ public class GUICollection1Screen extends AbstractContainerScreen<GUICollection1
 		this.imageHeight = 55;
 	}
 
-	@Override
-	public void updateMenuState(int elementType, String name, Object elementState) {
-		menuStateUpdateActive = true;
-		menuStateUpdateActive = false;
-	}
-
 	private static final ResourceLocation texture = ResourceLocation.parse("roberts_collection:textures/screens/gui_collection_1.png");
 
 	@Override
 	public void render(GuiGraphics guiGraphics, int mouseX, int mouseY, float partialTicks) {
-		this.renderBackground(guiGraphics);
 		super.render(guiGraphics, mouseX, mouseY, partialTicks);
 		this.renderTooltip(guiGraphics, mouseX, mouseY);
 	}
@@ -79,8 +71,7 @@ public class GUICollection1Screen extends AbstractContainerScreen<GUICollection1
 			int x = GUICollection1Screen.this.x;
 			int y = GUICollection1Screen.this.y;
 			if (true) {
-				RobertsCollectionMod.PACKET_HANDLER.sendToServer(new GUICollection1ButtonMessage(0, x, y, z));
-				GUICollection1ButtonMessage.handleButtonAction(entity, 0, x, y, z);
+				PacketDistributor.sendToServer(new GUICollection1ButtonMessage(0, x, y, z));
 			}
 		}).bounds(this.leftPos + 52, this.topPos + 25, 66, 20).build();
 		this.addRenderableWidget(button_open_box);

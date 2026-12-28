@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "roberts_collection_box_3",
+  "pattern": [
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "item": "roberts_collection:monika"
+    }
+  },
+  "result": {
+    "id": "roberts_collection:collection_box_3",
+    "count": 1
+  }
+}

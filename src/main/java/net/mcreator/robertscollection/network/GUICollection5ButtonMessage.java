@@ -1,64 +1,35 @@
 package net.mcreator.robertscollection.network;
 
-import net.minecraftforge.network.NetworkEvent;
-import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
-import net.minecraftforge.fml.common.Mod;
-import net.minecraftforge.eventbus.api.SubscribeEvent;
+import net.neoforged.neoforge.network.handling.IPayloadContext;
 
-import net.minecraft.world.entity.player.Player;
-import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.core.BlockPos;
+import net.minecraft.network.RegistryFriendlyByteBuf;
+import net.minecraft.network.codec.StreamCodec;
+import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.level.ServerPlayer;
 
-import net.mcreator.robertscollection.catalog.RCCatalogRewards;
 import net.mcreator.robertscollection.RobertsCollectionMod;
+import net.mcreator.robertscollection.catalog.RCCatalogRewards;
 
-import java.util.function.Supplier;
-
-@Mod.EventBusSubscriber(bus = Mod.EventBusSubscriber.Bus.MOD)
-public class GUICollection5ButtonMessage {
-	private final int buttonID, x, y, z;
-
-	public GUICollection5ButtonMessage(FriendlyByteBuf buffer) {
-		this.buttonID = buffer.readInt();
-		this.x = buffer.readInt();
-		this.y = buffer.readInt();
-		this.z = buffer.readInt();
-	}
-
-	public GUICollection5ButtonMessage(int buttonID, int x, int y, int z) {
-		this.buttonID = buttonID;
-		this.x = x;
-		this.y = y;
-		this.z = z;
-	}
-
-	public static void buffer(GUICollection5ButtonMessage message, FriendlyByteBuf buffer) {
+public record GUICollection5ButtonMessage(int buttonID, int x, int y, int z) implements CustomPacketPayload {
+	public static final Type<GUICollection5ButtonMessage> TYPE = new Type<>(ResourceLocation.fromNamespaceAndPath(RobertsCollectionMod.MODID, "gui_collection_5_buttons"));
+	public static final StreamCodec<RegistryFriendlyByteBuf, GUICollection5ButtonMessage> STREAM_CODEC = StreamCodec.of((RegistryFriendlyByteBuf buffer, GUICollection5ButtonMessage message) -> {
 		buffer.writeInt(message.buttonID);
 		buffer.writeInt(message.x);
 		buffer.writeInt(message.y);
 		buffer.writeInt(message.z);
+	}, (RegistryFriendlyByteBuf buffer) -> new GUICollection5ButtonMessage(buffer.readInt(), buffer.readInt(), buffer.readInt(), buffer.readInt()));
+
+	@Override
+	public Type<GUICollection5ButtonMessage> type() {
+		return TYPE;
 	}
 
-	public static void handler(GUICollection5ButtonMessage message, Supplier<NetworkEvent.Context> contextSupplier) {
-		NetworkEvent.Context context = contextSupplier.get();
+	public static void handleData(final GUICollection5ButtonMessage message, final IPayloadContext context) {
 		context.enqueueWork(() -> {
-			Player entity = context.getSender();
-			int buttonID = message.buttonID;
-			int x = message.x;
-			int y = message.y;
-			int z = message.z;
-			handleButtonAction(entity, buttonID, x, y, z);
+			if (message.buttonID == 0 && context.player() instanceof ServerPlayer player)
+				RCCatalogRewards.openBox(player, 5, new BlockPos(message.x, message.y, message.z));
 		});
-		context.setPacketHandled(true);
-	}
-
-	public static void handleButtonAction(Player entity, int buttonID, int x, int y, int z) {
-		if (buttonID == 0 && entity instanceof net.minecraft.server.level.ServerPlayer serverPlayer)
-			RCCatalogRewards.openBox(serverPlayer, 5, new BlockPos(x, y, z));
-	}
-
-	@SubscribeEvent
-	public static void registerMessage(FMLCommonSetupEvent event) {
-		RobertsCollectionMod.addNetworkMessage(GUICollection5ButtonMessage.class, GUICollection5ButtonMessage::buffer, GUICollection5ButtonMessage::new, GUICollection5ButtonMessage::handler);
 	}
 }

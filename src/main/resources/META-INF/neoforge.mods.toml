@@ -1,0 +1,30 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="Creative Commons Attribution-NonCommercial 3.0"
+
+[[mods]]
+modId="roberts_collection"
+version="3.0.0"
+displayName="Robert's Collection"
+displayURL="https://www.curseforge.com/minecraft/mc-mods/roberts-collection"
+logoFile="logo.png"
+credits="Created using mod maker MCreator - https://mcreator.net/about"
+authors="RobertoImI"
+description="Collect 105 figures from your favorite video games, anime, series and movies! Open mystery boxes from 5 different sets, find special figures sold by the Wandering Trader, track your progress with the Collection Album, and trade your duplicates for new boxes. Works in singleplayer and multiplayer."
+
+# Start of user code block mod configuration
+# End of user code block mod configuration
+
+[[dependencies.roberts_collection]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.roberts_collection]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="AFTER"
+    side="BOTH"
