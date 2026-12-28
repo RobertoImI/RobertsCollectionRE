@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/soldierguard2",
+  "textures": {
+    "all": "roberts_collection:block/soldierguard2icon",
+    "particle": "roberts_collection:block/soldierguard2icon",
+    "0": "roberts_collection:block/soldierguard2",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

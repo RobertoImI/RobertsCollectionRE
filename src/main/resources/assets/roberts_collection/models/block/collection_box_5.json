@@ -1,0 +1,9 @@
+{
+  "parent": "roberts_collection:custom/collectionbox5",
+  "textures": {
+    "all": "roberts_collection:block/collectionbox5icon",
+    "particle": "roberts_collection:block/collectionbox5icon",
+    "1": "roberts_collection:block/collectionbox5"
+  },
+  "render_type": "solid"
+}

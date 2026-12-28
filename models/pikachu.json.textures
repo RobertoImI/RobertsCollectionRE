@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "pikachu",
+        "1": "vidrioblancopokemon"
+      },
+      "name": "default"
+    }
+  }
+}

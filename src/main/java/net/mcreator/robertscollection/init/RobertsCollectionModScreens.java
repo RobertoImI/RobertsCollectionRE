@@ -10,6 +10,7 @@ import net.minecraftforge.api.distmarker.Dist;
 
 import net.minecraft.client.gui.screens.MenuScreens;
 
+import net.mcreator.robertscollection.client.gui.GUICollection5Screen;
 import net.mcreator.robertscollection.client.gui.GUICollection4Screen;
 import net.mcreator.robertscollection.client.gui.GUICollection3Screen;
 import net.mcreator.robertscollection.client.gui.GUICollection2Screen;
@@ -24,6 +25,7 @@ public class RobertsCollectionModScreens {
 			MenuScreens.register(RobertsCollectionModMenus.GUI_COLLECTION_2.get(), GUICollection2Screen::new);
 			MenuScreens.register(RobertsCollectionModMenus.GUI_COLLECTION_3.get(), GUICollection3Screen::new);
 			MenuScreens.register(RobertsCollectionModMenus.GUI_COLLECTION_4.get(), GUICollection4Screen::new);
+			MenuScreens.register(RobertsCollectionModMenus.GUI_COLLECTION_5.get(), GUICollection5Screen::new);
 		});
 	}
 

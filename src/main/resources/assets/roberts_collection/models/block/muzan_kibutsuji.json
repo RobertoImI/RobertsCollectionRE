@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/muzankibutsuji",
+  "textures": {
+    "all": "roberts_collection:block/muzanicon",
+    "particle": "roberts_collection:block/muzanicon",
+    "0": "roberts_collection:block/muzankibutsuji",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

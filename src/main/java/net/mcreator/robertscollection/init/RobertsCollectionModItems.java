@@ -111,6 +111,20 @@ public class RobertsCollectionModItems {
 	public static final RegistryObject<Item> SEONG_GI_HUN = block(RobertsCollectionModBlocks.SEONG_GI_HUN);
 	public static final RegistryObject<Item> KANG_SAE_BYEOK = block(RobertsCollectionModBlocks.KANG_SAE_BYEOK);
 	public static final RegistryObject<Item> FRONT_MAN = block(RobertsCollectionModBlocks.FRONT_MAN);
+	public static final RegistryObject<Item> SQUARE_GUARD = block(RobertsCollectionModBlocks.SQUARE_GUARD);
+	public static final RegistryObject<Item> TRIANGLE_GUARD = block(RobertsCollectionModBlocks.TRIANGLE_GUARD);
+	public static final RegistryObject<Item> CIRCLE_GUARD = block(RobertsCollectionModBlocks.CIRCLE_GUARD);
+	public static final RegistryObject<Item> CHARLIE_MORNINGSTAR = block(RobertsCollectionModBlocks.CHARLIE_MORNINGSTAR);
+	public static final RegistryObject<Item> VAGGIE = block(RobertsCollectionModBlocks.VAGGIE);
+	public static final RegistryObject<Item> ANGEL_DUST = block(RobertsCollectionModBlocks.ANGEL_DUST);
+	public static final RegistryObject<Item> ALASTOR = block(RobertsCollectionModBlocks.ALASTOR);
+	public static final RegistryObject<Item> VOX = block(RobertsCollectionModBlocks.VOX);
+	public static final RegistryObject<Item> TANJIRO_KAMADO = block(RobertsCollectionModBlocks.TANJIRO_KAMADO);
+	public static final RegistryObject<Item> NEZUKO_KAMADO = block(RobertsCollectionModBlocks.NEZUKO_KAMADO);
+	public static final RegistryObject<Item> INOSUKE_HASHIBIRA = block(RobertsCollectionModBlocks.INOSUKE_HASHIBIRA);
+	public static final RegistryObject<Item> ZENITSU_AGATSUMA = block(RobertsCollectionModBlocks.ZENITSU_AGATSUMA);
+	public static final RegistryObject<Item> MUZAN_KIBUTSUJI = block(RobertsCollectionModBlocks.MUZAN_KIBUTSUJI);
+	public static final RegistryObject<Item> COLLECTION_BOX_5 = block(RobertsCollectionModBlocks.COLLECTION_BOX_5);
 
 	// Start of user code block custom items
 	// End of user code block custom items

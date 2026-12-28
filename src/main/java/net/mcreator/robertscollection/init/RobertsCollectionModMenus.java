@@ -15,6 +15,7 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.client.Minecraft;
 
+import net.mcreator.robertscollection.world.inventory.GUICollection5Menu;
 import net.mcreator.robertscollection.world.inventory.GUICollection4Menu;
 import net.mcreator.robertscollection.world.inventory.GUICollection3Menu;
 import net.mcreator.robertscollection.world.inventory.GUICollection2Menu;
@@ -30,6 +31,7 @@ public class RobertsCollectionModMenus {
 	public static final RegistryObject<MenuType<GUICollection2Menu>> GUI_COLLECTION_2 = REGISTRY.register("gui_collection_2", () -> IForgeMenuType.create(GUICollection2Menu::new));
 	public static final RegistryObject<MenuType<GUICollection3Menu>> GUI_COLLECTION_3 = REGISTRY.register("gui_collection_3", () -> IForgeMenuType.create(GUICollection3Menu::new));
 	public static final RegistryObject<MenuType<GUICollection4Menu>> GUI_COLLECTION_4 = REGISTRY.register("gui_collection_4", () -> IForgeMenuType.create(GUICollection4Menu::new));
+	public static final RegistryObject<MenuType<GUICollection5Menu>> GUI_COLLECTION_5 = REGISTRY.register("gui_collection_5", () -> IForgeMenuType.create(GUICollection5Menu::new));
 
 	public interface MenuAccessor {
 		Map<String, Object> getMenuState();

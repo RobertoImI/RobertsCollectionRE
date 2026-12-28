@@ -106,6 +106,7 @@ public class RobertsCollectionModTabs {
 				tabData.accept(RobertsCollectionModBlocks.THOMAS_BANGALTER.get().asItem());
 				tabData.accept(RobertsCollectionModBlocks.GUY_MANUEL.get().asItem());
 				tabData.accept(RobertsCollectionModBlocks.SPIDER_MAN.get().asItem());
+				tabData.accept(RobertsCollectionModBlocks.COLLECTION_BOX_5.get().asItem());
 				tabData.accept(RobertsCollectionModBlocks.FRIEREN.get().asItem());
 				tabData.accept(RobertsCollectionModBlocks.FERN.get().asItem());
 				tabData.accept(RobertsCollectionModBlocks.STARK.get().asItem());
@@ -113,5 +114,18 @@ public class RobertsCollectionModTabs {
 				tabData.accept(RobertsCollectionModBlocks.SEONG_GI_HUN.get().asItem());
 				tabData.accept(RobertsCollectionModBlocks.KANG_SAE_BYEOK.get().asItem());
 				tabData.accept(RobertsCollectionModBlocks.FRONT_MAN.get().asItem());
+				tabData.accept(RobertsCollectionModBlocks.SQUARE_GUARD.get().asItem());
+				tabData.accept(RobertsCollectionModBlocks.TRIANGLE_GUARD.get().asItem());
+				tabData.accept(RobertsCollectionModBlocks.CIRCLE_GUARD.get().asItem());
+				tabData.accept(RobertsCollectionModBlocks.CHARLIE_MORNINGSTAR.get().asItem());
+				tabData.accept(RobertsCollectionModBlocks.VAGGIE.get().asItem());
+				tabData.accept(RobertsCollectionModBlocks.ANGEL_DUST.get().asItem());
+				tabData.accept(RobertsCollectionModBlocks.ALASTOR.get().asItem());
+				tabData.accept(RobertsCollectionModBlocks.VOX.get().asItem());
+				tabData.accept(RobertsCollectionModBlocks.TANJIRO_KAMADO.get().asItem());
+				tabData.accept(RobertsCollectionModBlocks.NEZUKO_KAMADO.get().asItem());
+				tabData.accept(RobertsCollectionModBlocks.INOSUKE_HASHIBIRA.get().asItem());
+				tabData.accept(RobertsCollectionModBlocks.ZENITSU_AGATSUMA.get().asItem());
+				tabData.accept(RobertsCollectionModBlocks.MUZAN_KIBUTSUJI.get().asItem());
 			}).build());
 }

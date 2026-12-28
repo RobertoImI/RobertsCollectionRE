@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/zenitsuagatsuma",
+  "textures": {
+    "all": "roberts_collection:block/zenitsuagatsumaicon",
+    "particle": "roberts_collection:block/zenitsuagatsumaicon",
+    "0": "roberts_collection:block/zenitsuagatsuma",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

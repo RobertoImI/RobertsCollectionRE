@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "roberts_collection:blocks/inosuke_hashibira",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "roberts_collection:inosuke_hashibira"
+        }
+      ]
+    }
+  ]
+}

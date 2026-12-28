@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/alastorhazbinhotel",
+  "textures": {
+    "all": "roberts_collection:block/alastorhazbinhotelicon",
+    "particle": "roberts_collection:block/alastorhazbinhotelicon",
+    "0": "roberts_collection:block/alastorhazbinhotel",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

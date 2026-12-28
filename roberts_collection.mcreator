@@ -1993,6 +1993,329 @@
         ]
       },
       "path": "~/Collectibles"
+    },
+    {
+      "name": "SquareGuard",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "square_guard",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/roberts_collection/models/item/square_guard.json",
+          "src/main/resources/assets/roberts_collection/models/block/square_guard.json",
+          "src/main/resources/assets/roberts_collection/blockstates/square_guard.json",
+          "src/main/java/net/mcreator/robertscollection/block/SquareGuardBlock.java",
+          "src/main/resources/data/roberts_collection/loot_tables/blocks/square_guard.json"
+        ]
+      },
+      "path": "~/Collectibles"
+    },
+    {
+      "name": "TriangleGuard",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "triangle_guard",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/robertscollection/block/TriangleGuardBlock.java",
+          "src/main/resources/assets/roberts_collection/models/block/triangle_guard.json",
+          "src/main/resources/assets/roberts_collection/blockstates/triangle_guard.json",
+          "src/main/resources/assets/roberts_collection/models/item/triangle_guard.json",
+          "src/main/resources/data/roberts_collection/loot_tables/blocks/triangle_guard.json"
+        ]
+      },
+      "path": "~/Collectibles"
+    },
+    {
+      "name": "CircleGuard",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "circle_guard",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/roberts_collection/models/block/circle_guard.json",
+          "src/main/resources/assets/roberts_collection/models/item/circle_guard.json",
+          "src/main/java/net/mcreator/robertscollection/block/CircleGuardBlock.java",
+          "src/main/resources/data/roberts_collection/loot_tables/blocks/circle_guard.json",
+          "src/main/resources/assets/roberts_collection/blockstates/circle_guard.json"
+        ]
+      },
+      "path": "~/Collectibles"
+    },
+    {
+      "name": "CharlieMorningstar",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "charlie_morningstar",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/roberts_collection/loot_tables/blocks/charlie_morningstar.json",
+          "src/main/resources/assets/roberts_collection/models/block/charlie_morningstar.json",
+          "src/main/resources/assets/roberts_collection/models/item/charlie_morningstar.json",
+          "src/main/resources/assets/roberts_collection/blockstates/charlie_morningstar.json",
+          "src/main/java/net/mcreator/robertscollection/block/CharlieMorningstarBlock.java"
+        ]
+      },
+      "path": "~/Collectibles"
+    },
+    {
+      "name": "Vaggie",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "vaggie",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/roberts_collection/models/item/vaggie.json",
+          "src/main/java/net/mcreator/robertscollection/block/VaggieBlock.java",
+          "src/main/resources/assets/roberts_collection/models/block/vaggie.json",
+          "src/main/resources/data/roberts_collection/loot_tables/blocks/vaggie.json",
+          "src/main/resources/assets/roberts_collection/blockstates/vaggie.json"
+        ]
+      },
+      "path": "~/Collectibles"
+    },
+    {
+      "name": "AngelDust",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "angel_dust",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/roberts_collection/models/block/angel_dust.json",
+          "src/main/resources/assets/roberts_collection/models/item/angel_dust.json",
+          "src/main/java/net/mcreator/robertscollection/block/AngelDustBlock.java",
+          "src/main/resources/data/roberts_collection/loot_tables/blocks/angel_dust.json",
+          "src/main/resources/assets/roberts_collection/blockstates/angel_dust.json"
+        ]
+      },
+      "path": "~/Collectibles"
+    },
+    {
+      "name": "Alastor",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alastor",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/robertscollection/block/AlastorBlock.java",
+          "src/main/resources/assets/roberts_collection/models/item/alastor.json",
+          "src/main/resources/assets/roberts_collection/models/block/alastor.json",
+          "src/main/resources/data/roberts_collection/loot_tables/blocks/alastor.json",
+          "src/main/resources/assets/roberts_collection/blockstates/alastor.json"
+        ]
+      },
+      "path": "~/Collectibles"
+    },
+    {
+      "name": "Vox",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "vox",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/roberts_collection/loot_tables/blocks/vox.json",
+          "src/main/resources/assets/roberts_collection/blockstates/vox.json",
+          "src/main/resources/assets/roberts_collection/models/item/vox.json",
+          "src/main/resources/assets/roberts_collection/models/block/vox.json",
+          "src/main/java/net/mcreator/robertscollection/block/VoxBlock.java"
+        ]
+      },
+      "path": "~/Collectibles"
+    },
+    {
+      "name": "TanjiroKamado",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tanjiro_kamado",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/robertscollection/block/TanjiroKamadoBlock.java",
+          "src/main/resources/assets/roberts_collection/models/item/tanjiro_kamado.json",
+          "src/main/resources/assets/roberts_collection/models/block/tanjiro_kamado.json",
+          "src/main/resources/data/roberts_collection/loot_tables/blocks/tanjiro_kamado.json",
+          "src/main/resources/assets/roberts_collection/blockstates/tanjiro_kamado.json"
+        ]
+      },
+      "path": "~/Collectibles"
+    },
+    {
+      "name": "NezukoKamado",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "nezuko_kamado",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/roberts_collection/loot_tables/blocks/nezuko_kamado.json",
+          "src/main/resources/assets/roberts_collection/blockstates/nezuko_kamado.json",
+          "src/main/resources/assets/roberts_collection/models/item/nezuko_kamado.json",
+          "src/main/resources/assets/roberts_collection/models/block/nezuko_kamado.json",
+          "src/main/java/net/mcreator/robertscollection/block/NezukoKamadoBlock.java"
+        ]
+      },
+      "path": "~/Collectibles"
+    },
+    {
+      "name": "InosukeHashibira",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "inosuke_hashibira",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/roberts_collection/models/item/inosuke_hashibira.json",
+          "src/main/resources/assets/roberts_collection/models/block/inosuke_hashibira.json",
+          "src/main/resources/data/roberts_collection/loot_tables/blocks/inosuke_hashibira.json",
+          "src/main/resources/assets/roberts_collection/blockstates/inosuke_hashibira.json",
+          "src/main/java/net/mcreator/robertscollection/block/InosukeHashibiraBlock.java"
+        ]
+      },
+      "path": "~/Collectibles"
+    },
+    {
+      "name": "ZenitsuAgatsuma",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "zenitsu_agatsuma",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/roberts_collection/models/block/zenitsu_agatsuma.json",
+          "src/main/resources/data/roberts_collection/loot_tables/blocks/zenitsu_agatsuma.json",
+          "src/main/java/net/mcreator/robertscollection/block/ZenitsuAgatsumaBlock.java",
+          "src/main/resources/assets/roberts_collection/models/item/zenitsu_agatsuma.json",
+          "src/main/resources/assets/roberts_collection/blockstates/zenitsu_agatsuma.json"
+        ]
+      },
+      "path": "~/Collectibles"
+    },
+    {
+      "name": "MuzanKibutsuji",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "muzan_kibutsuji",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/roberts_collection/loot_tables/blocks/muzan_kibutsuji.json",
+          "src/main/resources/assets/roberts_collection/models/block/muzan_kibutsuji.json",
+          "src/main/resources/assets/roberts_collection/blockstates/muzan_kibutsuji.json",
+          "src/main/resources/assets/roberts_collection/models/item/muzan_kibutsuji.json",
+          "src/main/java/net/mcreator/robertscollection/block/MuzanKibutsujiBlock.java"
+        ]
+      },
+      "path": "~/Collectibles"
+    },
+    {
+      "name": "CollectionBox5",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "collection_box_5",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/roberts_collection/blockstates/collection_box_5.json",
+          "src/main/resources/assets/roberts_collection/models/item/collection_box_5.json",
+          "src/main/resources/assets/roberts_collection/models/block/collection_box_5.json",
+          "src/main/java/net/mcreator/robertscollection/block/CollectionBox5Block.java",
+          "src/main/resources/data/roberts_collection/loot_tables/blocks/collection_box_5.json"
+        ]
+      },
+      "path": "~/Boxes"
+    },
+    {
+      "name": "GUIOpenBox5",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gui_open_box_5",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/robertscollection/procedures/GUIOpenBox5Procedure.java"
+        ]
+      },
+      "path": "~/Procedures"
+    },
+    {
+      "name": "FigureRandom5",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "figure_random_5",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/robertscollection/procedures/FigureRandom5Procedure.java"
+        ]
+      },
+      "path": "~/Procedures"
+    },
+    {
+      "name": "GUICollection5",
+      "type": "gui",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "gui_collection_5",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/robertscollection/network/GUICollection5ButtonMessage.java",
+          "src/main/java/net/mcreator/robertscollection/client/gui/GUICollection5Screen.java",
+          "src/main/java/net/mcreator/robertscollection/world/inventory/GUICollection5Menu.java"
+        ]
+      },
+      "path": "~/GUI"
     }
   ],
   "variable_elements": [
@@ -2210,13 +2533,27 @@
       "ThomasBangalter",
       "GuyManuel",
       "SpiderMan",
+      "CollectionBox5",
       "Frieren",
       "Fern",
       "Stark",
       "Himmel",
       "SeongGiHun",
       "KangSaeByeok",
-      "FrontMan"
+      "FrontMan",
+      "SquareGuard",
+      "TriangleGuard",
+      "CircleGuard",
+      "CharlieMorningstar",
+      "Vaggie",
+      "AngelDust",
+      "Alastor",
+      "Vox",
+      "TanjiroKamado",
+      "NezukoKamado",
+      "InosukeHashibira",
+      "ZenitsuAgatsuma",
+      "MuzanKibutsuji"
     ]
   },
   "language_map": {
@@ -2424,7 +2761,37 @@
       "block.roberts_collection.kang_sae_byeok": "Kang Sae-byeok Player 067",
       "block.roberts_collection.kang_sae_byeok.description_0": "§2Collectible",
       "block.roberts_collection.front_man": "Front Man",
-      "block.roberts_collection.front_man.description_0": "§2Collectible"
+      "block.roberts_collection.front_man.description_0": "§2Collectible",
+      "block.roberts_collection.square_guard.description_0": "§2Collectible",
+      "block.roberts_collection.square_guard": "Square Guard",
+      "block.roberts_collection.triangle_guard.description_0": "§2Collectible",
+      "block.roberts_collection.triangle_guard": "Triangle Guard",
+      "block.roberts_collection.circle_guard": "Circle Guard",
+      "block.roberts_collection.circle_guard.description_0": "§2Collectible",
+      "block.roberts_collection.charlie_morningstar": "Charlie Morningstar",
+      "block.roberts_collection.charlie_morningstar.description_0": "§2Collectible",
+      "block.roberts_collection.vaggie.description_0": "§2Collectible",
+      "block.roberts_collection.vaggie": "Vaggie",
+      "block.roberts_collection.angel_dust.description_0": "§2Collectible",
+      "block.roberts_collection.angel_dust": "Angel Dust",
+      "block.roberts_collection.alastor": "Alastor",
+      "block.roberts_collection.alastor.description_0": "§2Collectible",
+      "block.roberts_collection.vox.description_0": "§2Collectible",
+      "block.roberts_collection.vox": "Vox",
+      "block.roberts_collection.tanjiro_kamado.description_0": "§2Collectible",
+      "block.roberts_collection.tanjiro_kamado": "Tanjiro Kamado",
+      "block.roberts_collection.nezuko_kamado": "Nezuko Kamado",
+      "block.roberts_collection.nezuko_kamado.description_0": "§2Collectible",
+      "block.roberts_collection.inosuke_hashibira.description_0": "§2Collectible",
+      "block.roberts_collection.inosuke_hashibira": "Inosuke Hashibira",
+      "block.roberts_collection.zenitsu_agatsuma": "Zenitsu Agatsuma",
+      "block.roberts_collection.zenitsu_agatsuma.description_0": "§2Collectible",
+      "block.roberts_collection.muzan_kibutsuji": "Muzan Kibutsuji",
+      "block.roberts_collection.muzan_kibutsuji.description_0": "§2Collectible",
+      "block.roberts_collection.collection_box_5.description_0": "Contains a random collector\u0027s figure",
+      "block.roberts_collection.collection_box_5": "§2Collection Box Set #5",
+      "gui.roberts_collection.gui_collection_5.label_roberts_collection_box_1": "Robert\u0027s Collection Box 5",
+      "gui.roberts_collection.gui_collection_5.button_open_box": "Open Box"
     },
     "es_es": {
       "block.roberts_collection.sonic_the_hedgehog.description_0": "§6Coleccionable",
@@ -2616,7 +2983,7 @@
       "block.roberts_collection.thomas_bangalter.description_0": "§5Collectible",
       "block.roberts_collection.guy_manuel.description_0": "§5Collectible",
       "block.roberts_collection.guy_manuel": "Thomas Bangalter",
-      "block.roberts_collection.spider_man": "Semibot",
+      "block.roberts_collection.spider_man": "Spider-Man",
       "block.roberts_collection.spider_man.description_0": "§5Collectible",
       "block.roberts_collection.frieren": "Spider-Man",
       "block.roberts_collection.frieren.description_0": "§5Collectible",
@@ -2631,7 +2998,37 @@
       "block.roberts_collection.kang_sae_byeok": "Kang Sae-byeok Jugadora 067",
       "block.roberts_collection.kang_sae_byeok.description_0": "§2Coleccionable",
       "block.roberts_collection.front_man": "El Líder",
-      "block.roberts_collection.front_man.description_0": "§2Coleccionable"
+      "block.roberts_collection.front_man.description_0": "§2Coleccionable",
+      "block.roberts_collection.square_guard.description_0": "§2Coleccionable",
+      "block.roberts_collection.square_guard": "Guardia Cuadrado",
+      "block.roberts_collection.triangle_guard.description_0": "§2Coleccionable",
+      "block.roberts_collection.triangle_guard": "Guardia Triángulo",
+      "block.roberts_collection.circle_guard": "Guardia Círculo",
+      "block.roberts_collection.circle_guard.description_0": "§2Coleccionable",
+      "block.roberts_collection.charlie_morningstar": "Circle Guard",
+      "block.roberts_collection.charlie_morningstar.description_0": "§2Collectible",
+      "block.roberts_collection.vaggie.description_0": "§2Collectible",
+      "block.roberts_collection.vaggie": "Charlie Morningstar",
+      "block.roberts_collection.angel_dust.description_0": "§2Collectible",
+      "block.roberts_collection.angel_dust": "Vaggie",
+      "block.roberts_collection.alastor": "Angel Dust",
+      "block.roberts_collection.alastor.description_0": "§2Collectible",
+      "block.roberts_collection.vox.description_0": "§2Collectible",
+      "block.roberts_collection.vox": "Alastor",
+      "block.roberts_collection.tanjiro_kamado.description_0": "§2Collectible",
+      "block.roberts_collection.tanjiro_kamado": "Vox",
+      "block.roberts_collection.nezuko_kamado": "Tanjiro Kamado",
+      "block.roberts_collection.nezuko_kamado.description_0": "§2Collectible",
+      "block.roberts_collection.inosuke_hashibira.description_0": "§2Collectible",
+      "block.roberts_collection.inosuke_hashibira": "Nezuko Kamado",
+      "block.roberts_collection.zenitsu_agatsuma": "Inosuke Hashibira",
+      "block.roberts_collection.zenitsu_agatsuma.description_0": "§2Collectible",
+      "block.roberts_collection.muzan_kibutsuji": "Zenitsu Agatsuma",
+      "block.roberts_collection.muzan_kibutsuji.description_0": "§2Collectible",
+      "block.roberts_collection.collection_box_5.description_0": "Contains a random collector\u0027s figure",
+      "block.roberts_collection.collection_box_5": "§5Collection Box Set #4",
+      "gui.roberts_collection.gui_collection_5.label_roberts_collection_box_1": "Robert\u0027s Collection Box 4",
+      "gui.roberts_collection.gui_collection_5.button_open_box": "Open Box"
     },
     "es_mx": {
       "block.roberts_collection.sonic_the_hedgehog.description_0": "§6Coleccionable",
@@ -2823,7 +3220,7 @@
       "block.roberts_collection.thomas_bangalter.description_0": "§5Collectible",
       "block.roberts_collection.guy_manuel.description_0": "§5Collectible",
       "block.roberts_collection.guy_manuel": "Thomas Bangalter",
-      "block.roberts_collection.spider_man": "Semibot",
+      "block.roberts_collection.spider_man": "Spider-Man",
       "block.roberts_collection.spider_man.description_0": "§5Collectible",
       "block.roberts_collection.frieren": "Spider-Man",
       "block.roberts_collection.frieren.description_0": "§5Collectible",
@@ -2838,7 +3235,37 @@
       "block.roberts_collection.kang_sae_byeok": "Kang Sae-byeok Jugadora 067",
       "block.roberts_collection.kang_sae_byeok.description_0": "§2Collectible",
       "block.roberts_collection.front_man": "El Líder",
-      "block.roberts_collection.front_man.description_0": "§2Coleccionable"
+      "block.roberts_collection.front_man.description_0": "§2Coleccionable",
+      "block.roberts_collection.square_guard.description_0": "§2Coleccionable",
+      "block.roberts_collection.square_guard": "Guardia Cuadrado",
+      "block.roberts_collection.triangle_guard.description_0": "§2Coleccionable",
+      "block.roberts_collection.triangle_guard": "Guardia Triángulo",
+      "block.roberts_collection.circle_guard": "Guardia Círculo",
+      "block.roberts_collection.circle_guard.description_0": "§2Coleccionable",
+      "block.roberts_collection.charlie_morningstar": "Circle Guard",
+      "block.roberts_collection.charlie_morningstar.description_0": "§2Collectible",
+      "block.roberts_collection.vaggie.description_0": "§2Collectible",
+      "block.roberts_collection.vaggie": "Charlie Morningstar",
+      "block.roberts_collection.angel_dust.description_0": "§2Collectible",
+      "block.roberts_collection.angel_dust": "Vaggie",
+      "block.roberts_collection.alastor": "Angel Dust",
+      "block.roberts_collection.alastor.description_0": "§2Collectible",
+      "block.roberts_collection.vox.description_0": "§2Collectible",
+      "block.roberts_collection.vox": "Alastor",
+      "block.roberts_collection.tanjiro_kamado.description_0": "§2Collectible",
+      "block.roberts_collection.tanjiro_kamado": "Vox",
+      "block.roberts_collection.nezuko_kamado": "Tanjiro Kamado",
+      "block.roberts_collection.nezuko_kamado.description_0": "§2Collectible",
+      "block.roberts_collection.inosuke_hashibira.description_0": "§2Collectible",
+      "block.roberts_collection.inosuke_hashibira": "Nezuko Kamado",
+      "block.roberts_collection.zenitsu_agatsuma": "Inosuke Hashibira",
+      "block.roberts_collection.zenitsu_agatsuma.description_0": "§2Collectible",
+      "block.roberts_collection.muzan_kibutsuji": "Zenitsu Agatsuma",
+      "block.roberts_collection.muzan_kibutsuji.description_0": "§2Collectible",
+      "block.roberts_collection.collection_box_5.description_0": "Contains a random collector\u0027s figure",
+      "block.roberts_collection.collection_box_5": "§5Collection Box Set #4",
+      "gui.roberts_collection.gui_collection_5.label_roberts_collection_box_1": "Robert\u0027s Collection Box 4",
+      "gui.roberts_collection.gui_collection_5.button_open_box": "Open Box"
     }
   },
   "metadata": {

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "roberts_collection:block/inosuke_hashibira"
+    },
+    "facing=east": {
+      "model": "roberts_collection:block/inosuke_hashibira",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "roberts_collection:block/inosuke_hashibira",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "roberts_collection:block/inosuke_hashibira",
+      "y": 270
+    }
+  }
+}

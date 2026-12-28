@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/angeldusthazbinhotel",
+  "textures": {
+    "all": "roberts_collection:block/angeldusthazbinhotelicon",
+    "particle": "roberts_collection:block/angeldusthazbinhotelicon",
+    "0": "roberts_collection:block/angeldusthazbinhotel",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

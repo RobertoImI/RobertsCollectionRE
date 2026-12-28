@@ -156,89 +156,17 @@
             "price1": {
               "value": "Items.EMERALD"
             },
-            "countPrice1": 5,
+            "countPrice1": 3,
             "price2": {
               "value": ""
             },
             "countPrice2": 1,
             "offer": {
-              "value": "CUSTOM:Ekko"
+              "value": "CUSTOM:CollectionBox4"
             },
             "countOffer": 1,
             "level": 1,
-            "maxTrades": 2,
-            "xp": 0,
-            "priceMultiplier": 0.0
-          },
-          {
-            "price1": {
-              "value": "Items.EMERALD"
-            },
-            "countPrice1": 5,
-            "price2": {
-              "value": ""
-            },
-            "countPrice2": 1,
-            "offer": {
-              "value": "CUSTOM:Jayce"
-            },
-            "countOffer": 1,
-            "level": 1,
-            "maxTrades": 2,
-            "xp": 0,
-            "priceMultiplier": 0.0
-          },
-          {
-            "price1": {
-              "value": "Items.EMERALD"
-            },
-            "countPrice1": 5,
-            "price2": {
-              "value": ""
-            },
-            "countPrice2": 1,
-            "offer": {
-              "value": "CUSTOM:Silco"
-            },
-            "countOffer": 1,
-            "level": 1,
-            "maxTrades": 2,
-            "xp": 0,
-            "priceMultiplier": 0.0
-          },
-          {
-            "price1": {
-              "value": "Items.EMERALD"
-            },
-            "countPrice1": 5,
-            "price2": {
-              "value": ""
-            },
-            "countPrice2": 1,
-            "offer": {
-              "value": "CUSTOM:Viktor"
-            },
-            "countOffer": 1,
-            "level": 1,
-            "maxTrades": 2,
-            "xp": 0,
-            "priceMultiplier": 0.0
-          },
-          {
-            "price1": {
-              "value": "Items.EMERALD"
-            },
-            "countPrice1": 5,
-            "price2": {
-              "value": ""
-            },
-            "countPrice2": 1,
-            "offer": {
-              "value": "CUSTOM:SanPrincessMononoke"
-            },
-            "countOffer": 1,
-            "level": 1,
-            "maxTrades": 2,
+            "maxTrades": 5,
             "xp": 0,
             "priceMultiplier": 0.0
           },
@@ -252,7 +180,7 @@
             },
             "countPrice2": 1,
             "offer": {
-              "value": "CUSTOM:CollectionBox4"
+              "value": "CUSTOM:CollectionBox5"
             },
             "countOffer": 1,
             "level": 1,

@@ -1,0 +1,10 @@
+{
+  "parent": "roberts_collection:custom/vaggiehazbinhotel",
+  "textures": {
+    "all": "roberts_collection:block/vaggiehazbinhotelicon",
+    "particle": "roberts_collection:block/vaggiehazbinhotelicon",
+    "0": "roberts_collection:block/vaggiehazbinhotel",
+    "1": "roberts_collection:block/figurebase"
+  },
+  "render_type": "cutout"
+}

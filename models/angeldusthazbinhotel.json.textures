@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "angeldusthazbinhotel",
+        "1": "figurebase"
+      },
+      "name": "default"
+    }
+  }
+}
