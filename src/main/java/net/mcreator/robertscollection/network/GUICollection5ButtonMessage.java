@@ -5,12 +5,11 @@ import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 
-import net.minecraft.world.level.Level;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.core.BlockPos;
 
-import net.mcreator.robertscollection.procedures.FigureRandom5Procedure;
+import net.mcreator.robertscollection.catalog.RCCatalogRewards;
 import net.mcreator.robertscollection.RobertsCollectionMod;
 
 import java.util.function.Supplier;
@@ -54,14 +53,8 @@ public class GUICollection5ButtonMessage {
 	}
 
 	public static void handleButtonAction(Player entity, int buttonID, int x, int y, int z) {
-		Level world = entity.level();
-		// security measure to prevent arbitrary chunk generation
-		if (!world.hasChunkAt(new BlockPos(x, y, z)))
-			return;
-		if (buttonID == 0) {
-
-			FigureRandom5Procedure.execute(world, x, y, z, entity);
-		}
+		if (buttonID == 0 && entity instanceof net.minecraft.server.level.ServerPlayer serverPlayer)
+			RCCatalogRewards.openBox(serverPlayer, 5, new BlockPos(x, y, z));
 	}
 
 	@SubscribeEvent

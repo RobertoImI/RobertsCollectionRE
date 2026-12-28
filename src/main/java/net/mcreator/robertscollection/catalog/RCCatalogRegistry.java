@@ -21,6 +21,7 @@ public final class RCCatalogRegistry {
         box(RCCatalogCategory.BOX_SET_2, RCCatalogRarity.RARE, "princeof_persia", "samus_aran", "solid_snake", "aki_hayakawa", "denji", "himeno", "makima", "power", "simon_ghost_riley", "mega_man", "solaireof_astora", "captain_jack_sparrow", "dipper_pines", "mabel_pines", "john_wick", "the_mandalorian", "ai_hoshino", "hiro", "zero_two", "isaac_clarke");
         box(RCCatalogCategory.BOX_SET_3, RCCatalogRarity.EPIC, "madeline", "theo", "megumi_fushiguro", "nobara_kugisaki", "satoru_gojo", "yuji_itadori", "monika", "natsuki", "sayori", "yuri", "natsuki_subaru", "emilia", "rem", "ram", "caitlyn_kiramman", "vi", "jinx", "doom_slayer", "pomni", "the_employee");
         box(RCCatalogCategory.BOX_SET_4, RCCatalogRarity.EPIC, "ekko", "jayce", "silco", "viktor", "san_princess_mononoke", "saitama", "genos", "tatsumaki", "mumen_rider", "sung_jin_woo", "cha_hae_in", "rumi", "mira", "zoey", "green_goblin", "mysterio", "venom", "thomas_bangalter", "guy_manuel", "spider_man");
+        box(RCCatalogCategory.BOX_SET_5, RCCatalogRarity.EPIC, "frieren", "fern", "stark", "himmel", "seong_gi_hun", "kang_sae_byeok", "front_man", "square_guard", "triangle_guard", "circle_guard", "charlie_morningstar", "vaggie", "angel_dust", "alastor", "vox", "tanjiro_kamado", "nezuko_kamado", "inosuke_hashibira", "zenitsu_agatsuma", "muzan_kibutsuji");
         box(RCCatalogCategory.SPECIALS, RCCatalogRarity.SPECIAL, "walter_white", "jinx_arcane", "the_overworld", "special_steve", "special_alex");
     }
 

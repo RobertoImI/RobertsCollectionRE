@@ -20,7 +20,7 @@ public class RCCatalogScreen extends Screen {
     private static final ResourceLocation BACKGROUND = texture("ui/catalog_background.png");
     private static final int SIDEBAR_WIDTH = 116;
     private RCCatalogCategory category = RCCatalogCategory.ALL;
-    private int panelX, panelY, panelWidth, panelHeight, gridX, gridY, gridWidth, gridHeight, columns, cellSize, scroll;
+    private int panelX, panelY, panelWidth, panelHeight, gridX, gridY, gridWidth, gridHeight, columns, cellSize, scroll, rowHeight;
 
     public RCCatalogScreen() { super(Component.translatable("catalog.roberts_collection.title")); }
 
@@ -38,6 +38,8 @@ public class RCCatalogScreen extends Screen {
         gridHeight = panelHeight - 62;
         cellSize = Math.max(46, Math.min(76, gridWidth / 4));
         columns = Math.max(1, gridWidth / cellSize);
+        // Shrinks the category rows when the window is too short to show them all.
+        rowHeight = Math.min(44, (panelHeight - 40) / RCCatalogCategory.values().length);
         clampScroll();
     }
 
@@ -65,17 +67,22 @@ public class RCCatalogScreen extends Screen {
 
     private void renderCategories(GuiGraphics graphics, int mouseX, int mouseY) {
         int y = panelY + 34;
+        boolean compact = rowHeight < 40;
+        int boxHeight = rowHeight - (compact ? 3 : 6);
+        int iconSize = boxHeight - 6;
+        int lineGap = compact ? 10 : 14;
+        int textY = (boxHeight - lineGap - 8) / 2;
         for (RCCatalogCategory value : RCCatalogCategory.values()) {
-            boolean hovered = inside(mouseX, mouseY, panelX + 7, y, SIDEBAR_WIDTH - 14, 42);
+            boolean hovered = inside(mouseX, mouseY, panelX + 7, y, SIDEBAR_WIDTH - 14, boxHeight);
             int color = value == category ? 0xAA9A742D : hovered ? 0x88666666 : 0x55000000;
-            graphics.fill(panelX + 7, y, panelX + SIDEBAR_WIDTH - 7, y + 38, color);
-            renderBlockIcon(graphics, categoryBlock(value), panelX + 11, y + 3, 32, false);
-            Component name = Component.translatable(value.translationKey());
-            graphics.drawString(font, name, panelX + 47, y + 8, 0xFFFFFFFF, true);
+            graphics.fill(panelX + 7, y, panelX + SIDEBAR_WIDTH - 7, y + boxHeight, color);
+            renderBlockIcon(graphics, categoryBlock(value), panelX + 11 + (32 - iconSize) / 2, y + 3, iconSize, false);
+            String name = font.plainSubstrByWidth(Component.translatable(value.translationKey()).getString(), SIDEBAR_WIDTH - 56);
+            graphics.drawString(font, name, panelX + 47, y + textY, 0xFFFFFFFF, true);
             List<RCCatalogFigure> figures = RCCatalogRegistry.inCategory(value);
             long owned = figures.stream().filter(figure -> RCCatalogClientState.owns(figure.id())).count();
-            graphics.drawString(font, owned + "/" + figures.size(), panelX + 47, y + 22, 0xFFCCCCCC, false);
-            y += 44;
+            graphics.drawString(font, owned + "/" + figures.size(), panelX + 47, y + textY + lineGap, 0xFFCCCCCC, false);
+            y += rowHeight;
         }
     }
 
@@ -116,8 +123,8 @@ public class RCCatalogScreen extends Screen {
         if (button == 0) {
             int y = panelY + 34;
             for (RCCatalogCategory value : RCCatalogCategory.values()) {
-                if (inside(mouseX, mouseY, panelX + 7, y, SIDEBAR_WIDTH - 14, 42)) { category = value; scroll = 0; return true; }
-                y += 44;
+                if (inside(mouseX, mouseY, panelX + 7, y, SIDEBAR_WIDTH - 14, rowHeight - (rowHeight < 40 ? 3 : 6))) { category = value; scroll = 0; return true; }
+                y += rowHeight;
             }
             RCCatalogFigure clickedFigure = figureAt(mouseX, mouseY);
             if (clickedFigure != null) {
@@ -159,6 +166,7 @@ public class RCCatalogScreen extends Screen {
             case BOX_SET_2 -> "collection_box_2";
             case BOX_SET_3 -> "collection_box_3";
             case BOX_SET_4 -> "collection_box_4";
+            case BOX_SET_5 -> "collection_box_5";
             case SPECIALS -> "special_steve";
         };
     }
