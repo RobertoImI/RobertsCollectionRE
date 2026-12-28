@@ -4,13 +4,13 @@ license="Creative Commons Attribution-NonCommercial 3.0"
 
 [[mods]]
 modId="roberts_collection"
-version="2.0.0"
+version="3.0.0"
 displayName="Robert's Collection"
-displayURL="https://mcreator.net"
+displayURL="https://www.curseforge.com/minecraft/mc-mods/roberts-collection"
 logoFile="logo.png"
 credits="Created using mod maker MCreator - https://mcreator.net/about"
 authors="RobertoImI"
-description="This mod is designed for everyone who loves collecting. Inspired by the thrill of opening a surprise box, you\u2019ll be able to obtain exclusive figures from your favorite series, anime, video games, and movies.  Each mystery box contains a single figure, randomly chosen from the available options, making every opening unique and exciting.  In addition, the Wandering Trader brings special figures that can\u2019t be found in any box \u2014 true collector\u2019s items for the most dedicated players!  Complete the set, show off your favorites, and enjoy the experience of being a true collector inside Minecraft."
+description="Collect 105 figures from your favorite video games, anime, series and movies! Open mystery boxes from 5 different sets, find special figures sold by the Wandering Trader, track your progress with the Collection Album, and trade your duplicates for new boxes. Works in singleplayer and multiplayer."
 
 # Start of user code block mod configuration
 # End of user code block mod configuration

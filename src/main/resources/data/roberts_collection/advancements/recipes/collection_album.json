@@ -1,0 +1,49 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_figure": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "tag": "roberts_collection:figures"
+          }
+        ]
+      }
+    },
+    "has_box": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "roberts_collection:collection_box_1",
+              "roberts_collection:collection_box_2",
+              "roberts_collection:collection_box_3",
+              "roberts_collection:collection_box_4",
+              "roberts_collection:collection_box_5"
+            ]
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "roberts_collection:collection_album"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_figure",
+      "has_box",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "roberts_collection:collection_album"
+    ]
+  }
+}

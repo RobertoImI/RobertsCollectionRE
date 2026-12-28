@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "roberts_collection_box_4",
+  "pattern": [
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "item": "roberts_collection:san_princess_mononoke"
+    }
+  },
+  "result": {
+    "item": "roberts_collection:collection_box_4"
+  }
+}

@@ -39,14 +39,14 @@ public final class RCCatalogCommands {
 
     private static int grant(CommandSourceStack source, ServerPlayer player, String id) {
         if (!validate(source, id)) return 0;
-        boolean changed = RCCatalogProgress.markOwned(source.getServer(), player.getUUID(), id);
+        boolean changed = RCCatalogProgress.discover(source.getServer(), player.getUUID(), id);
         source.sendSuccess(() -> Component.translatable(changed ? "commands.roberts_collection.catalog.granted" : "commands.roberts_collection.catalog.already_owned", id, player.getDisplayName()), true);
         return changed ? 1 : 0;
     }
 
     private static int revoke(CommandSourceStack source, ServerPlayer player, String id) {
         if (!validate(source, id)) return 0;
-        boolean changed = RCCatalogProgress.revokeOwned(source.getServer(), player.getUUID(), id);
+        boolean changed = RCCatalogProgress.revoke(source.getServer(), player.getUUID(), id);
         source.sendSuccess(() -> Component.translatable(changed ? "commands.roberts_collection.catalog.revoked" : "commands.roberts_collection.catalog.not_owned", id, player.getDisplayName()), true);
         return changed ? 1 : 0;
     }

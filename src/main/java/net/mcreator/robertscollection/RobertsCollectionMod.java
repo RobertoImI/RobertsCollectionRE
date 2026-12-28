@@ -51,12 +51,13 @@ public class RobertsCollectionMod {
 		RobertsCollectionModMenus.REGISTRY.register(bus);
 
 		// Start of user code block mod init
+		net.mcreator.robertscollection.catalog.item.RCCatalogItems.REGISTRY.register(bus);
 		// End of user code block mod init
 	}
 
 	// Start of user code block mod methods
 	// End of user code block mod methods
-	private static final String PROTOCOL_VERSION = "1";
+	private static final String PROTOCOL_VERSION = "2";
 	public static final SimpleChannel PACKET_HANDLER = NetworkRegistry.newSimpleChannel(ResourceLocation.fromNamespaceAndPath(MODID, MODID), () -> PROTOCOL_VERSION, PROTOCOL_VERSION::equals, PROTOCOL_VERSION::equals);
 	private static int messageID = 0;
 

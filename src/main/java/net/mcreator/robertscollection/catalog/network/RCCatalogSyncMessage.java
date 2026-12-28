@@ -20,24 +20,25 @@ import java.util.UUID;
 import java.util.function.Supplier;
 
 @Mod.EventBusSubscriber(modid = "roberts_collection", bus = Mod.EventBusSubscriber.Bus.MOD)
-public record RCCatalogSyncMessage(Set<String> owned, boolean openScreen) {
+public record RCCatalogSyncMessage(Set<String> owned, Set<String> discovered, boolean openScreen) {
     public RCCatalogSyncMessage(FriendlyByteBuf buffer) {
-        this(new LinkedHashSet<>(buffer.readList(FriendlyByteBuf::readUtf)), buffer.readBoolean());
+        this(new LinkedHashSet<>(buffer.readList(FriendlyByteBuf::readUtf)), new LinkedHashSet<>(buffer.readList(FriendlyByteBuf::readUtf)), buffer.readBoolean());
     }
 
     public static void buffer(RCCatalogSyncMessage message, FriendlyByteBuf buffer) {
         buffer.writeCollection(message.owned, FriendlyByteBuf::writeUtf);
+        buffer.writeCollection(message.discovered, FriendlyByteBuf::writeUtf);
         buffer.writeBoolean(message.openScreen);
     }
 
     public static void handler(RCCatalogSyncMessage message, Supplier<NetworkEvent.Context> supplier) {
         NetworkEvent.Context context = supplier.get();
-        context.enqueueWork(() -> DistExecutor.unsafeRunWhenOn(Dist.CLIENT, () -> () -> RCCatalogClientState.receive(message.owned, message.openScreen)));
+        context.enqueueWork(() -> DistExecutor.unsafeRunWhenOn(Dist.CLIENT, () -> () -> RCCatalogClientState.receive(message.owned, message.discovered, message.openScreen)));
         context.setPacketHandled(true);
     }
 
     public static void send(ServerPlayer player, boolean openScreen) {
-        RobertsCollectionMod.PACKET_HANDLER.send(PacketDistributor.PLAYER.with(() -> player), new RCCatalogSyncMessage(RCCatalogProgress.getOwned(player.server, player.getUUID()), openScreen));
+        RobertsCollectionMod.PACKET_HANDLER.send(PacketDistributor.PLAYER.with(() -> player), new RCCatalogSyncMessage(RCCatalogProgress.getOwned(player.server, player.getUUID()), RCCatalogProgress.getDiscovered(player.server, player.getUUID()), openScreen));
     }
 
     public static void syncIfOnline(MinecraftServer server, UUID playerId, boolean openScreen) {

@@ -12,20 +12,21 @@ import net.mcreator.robertscollection.catalog.RCCatalogProgress;
 import java.util.function.Supplier;
 
 @Mod.EventBusSubscriber(modid = "roberts_collection", bus = Mod.EventBusSubscriber.Bus.MOD)
-public record RCCatalogToggleMessage(String figureId) {
+public record RCCatalogToggleMessage(String figureId, boolean marked) {
     public RCCatalogToggleMessage(FriendlyByteBuf buffer) {
-        this(buffer.readUtf());
+        this(buffer.readUtf(), buffer.readBoolean());
     }
 
     public static void buffer(RCCatalogToggleMessage message, FriendlyByteBuf buffer) {
         buffer.writeUtf(message.figureId);
+        buffer.writeBoolean(message.marked);
     }
 
     public static void handler(RCCatalogToggleMessage message, Supplier<NetworkEvent.Context> supplier) {
         NetworkEvent.Context context = supplier.get();
         context.enqueueWork(() -> {
             ServerPlayer player = context.getSender();
-            if (player != null) RCCatalogProgress.toggleOwned(player.server, player.getUUID(), message.figureId);
+            if (player != null) RCCatalogProgress.setMarked(player.server, player.getUUID(), message.figureId, message.marked);
         });
         context.setPacketHandled(true);
     }

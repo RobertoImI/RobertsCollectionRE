@@ -6,9 +6,11 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.HorizontalDirectionalBlock;
 import net.minecraft.world.level.block.state.BlockState;
+import net.mcreator.robertscollection.catalog.item.RCCatalogItems;
 import net.mcreator.robertscollection.init.RobertsCollectionModBlocks;
 import net.mcreator.robertscollection.world.inventory.GUICollection1Menu;
 import net.mcreator.robertscollection.world.inventory.GUICollection2Menu;
@@ -42,8 +44,12 @@ public final class RCCatalogRewards {
             result = result.setValue(HorizontalDirectionalBlock.FACING, box.getValue(HorizontalDirectionalBlock.FACING));
         if (!level.setBlock(pos, result, 3)) return false;
         level.sendParticles(ParticleTypes.FIREWORK, pos.getX() + 0.5, pos.getY() + 0.5, pos.getZ() + 0.5, 6, 0.1, 0.1, 0.1, 0.2);
-        RCCatalogProgress.markOwned(player.server, player.getUUID(), figure.id());
+        RCCatalogTracker.discover(player, figure.id());
         player.closeContainer();
+        if (RCCatalogProgress.claimFreeAlbum(player.server, player.getUUID())) {
+            ItemStack album = new ItemStack(RCCatalogItems.COLLECTION_ALBUM.get());
+            if (!player.getInventory().add(album)) player.drop(album, false);
+        }
         return true;
     }
 
